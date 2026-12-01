@@ -1,7 +1,7 @@
 # 🍅 Sheet Pan Sunday
-### Parmesan Panko Chicken with Orzo della Domenica
+### Parmesan Panko Chicken with Sunday Orzo
 
-*Two half-sheet pans, one trip into the oven, plus a pot of toasted orzo on the stove. ~50 minutes, serves 3–4 (dinner for 2 plus lunches). Thin chicken cutlets with a crunchy parm-panko crust go on one pan with plenty of space around them. The other pan holds cherry tomatoes that burst into a garlicky sauce, plus zucchini, pepper and a double load of shallots. The orzo (the *Orzo della Domenica*, see Tips) gets toasted golden, then simmered in broth until it's creamy, and at the end the whole veggie pan, juices and all, gets scraped into the pot. Everything roasts at **450°F** on pans that preheat with the oven, so the bottoms start sizzling the second they land. Stove heat is given as numbers on the dial, same as [Chickpea Chops](chickpea-chops.md).*
+*Two half-sheet pans, one trip into the oven, plus a pot of toasted orzo on the stove. ~50 minutes, serves 3–4 (dinner for 2 plus lunches). Thin chicken cutlets with a crunchy parm-panko crust go on one pan with plenty of space around them. The other pan holds cherry tomatoes that burst into a garlicky sauce, plus zucchini, pepper and a double load of shallots. The orzo (the *Sunday Orzo*) gets toasted golden, then simmered in broth until it's creamy, and at the end the whole veggie pan, juices and all, gets scraped into the pot. Everything roasts at **450°F** on pans that preheat with the oven, so the bottoms start sizzling the second they land. Stove heat is given as numbers on the dial, same as [Chickpea Chops](chickpea-chops.md).*
 
 ## Shopping List
 
@@ -10,7 +10,7 @@
 - Zucchini (1 medium)
 - Bell pepper (1). Red, orange or yellow, which are sweeter than green
 - Shallots (6 medium). Firm, with dry papery skins. Doubled on purpose: they melt into the orzo and they're the best part
-- Lemon (1)
+- Lemon (1). Just for the zest in the crust
 - Fresh basil (1 small pack, ~½ cup leaves)
 - Garlic (1 head). You'll use about 6 cloves
 
@@ -49,7 +49,7 @@
 - 1 tsp garlic powder
 - 1 tsp Italian seasoning
 - ½ tsp paprika
-- Zest of 1 lemon (save the lemon itself)
+- Zest of 1 lemon
 - 2 tbsp full-fat sour cream
 - 1 tsp Dijon mustard
 - 1 clove garlic, finely grated or minced
@@ -73,7 +73,6 @@
 - 2 tbsp cold unsalted butter
 - ½ cup grated Parmesan (~40 g / 1½ oz), added in two rounds
 - ~½ cup fresh basil leaves
-- The zested lemon
 
 ---
 
@@ -131,18 +130,17 @@ Sort everything into bowls by which pan it goes on, so loading the hot pans is f
 - 🌡️ **Pull the chicken at 160°F** in the thickest cutlet. It coasts up to 165°F while it rests.
 - ⚠️ **Stop the orzo while it's still a little soupy.** It keeps absorbing liquid off the heat, and the tomato juices are coming. If it goes dry before it's tender, add a splash more broth.
 
-### 6️⃣ Finish the Orzo della Domenica · ⏱ 4 min
+### 6️⃣ Finish the Sunday Orzo · ⏱ 4 min
 - Turn off the burner. Scrape the **whole veggie pan** into the orzo pot, including every bit of the garlicky oil and tomato juice. That's the sauce.
 - Smash about **half the tomatoes** and all the **roasted garlic cloves** against the side of the pot with a spoon. The garlic is soft enough to melt right into the sauce.
 - **Cheese round 1:** add the **2 tbsp cold butter** and **¼ cup Parmesan (~20 g)** and stir hard for about 30 seconds, until the butter melts in and the orzo looks glossy.
-- Tear in the **basil** and squeeze in **half the lemon**. Stir in more **broth**, a splash at a time, until it's creamy and loose.
+- Tear in the **basil**. Stir in more **broth**, a splash at a time, until it's creamy and loose.
 - **Cheese round 2:** stir in the other **¼ cup Parmesan (~20 g)**, then one last splash of broth if it tightens up.
-- ⚠️ **Two rounds, not one dump.** A big pile of cheese all at once seizes into stringy clumps. A smaller handful melts straight into the sauce, and the second round lands after the lemon and broth for a sharper, cheesier finish.
+- ⚠️ **Two rounds, not one dump.** A big pile of cheese all at once seizes into stringy clumps. A smaller handful melts straight into the sauce, and the second round lands after the broth for a sharper, cheesier finish.
 - Because nothing gets drained, the starch from the orzo stays in the pot. That's what pulls the butter, oil, tomato juice and parm together into a creamy, almost risotto-like sauce. Cold butter melts slowly, so it blends into the sauce instead of leaving a greasy film on top.
 
 ### 7️⃣ Serve
-- Cut the other **half lemon** into wedges.
-- Plate a cutlet next to a big scoop of the tomato orzo, with a lemon wedge to squeeze over the chicken right before you eat.
+- Plate a cutlet next to a big scoop of the Sunday Orzo.
 
 ---
 
@@ -155,7 +153,6 @@ Sort everything into bowls by which pan it goes on, so loading the hot pans is f
 - **Prep ahead:** cut the veggies and mix the crumbs in the morning, and keep them in the fridge. Crust the chicken right before it goes in, though. The crumbs go soft if they sit on the sour cream for hours.
 - **Leftovers:** re-crisp the cutlets at **375°F for 8–10 minutes** in the oven or air fryer. The microwave turns the crust soggy. The orzo soaks up more liquid in the fridge, so add a splash of broth or water before reheating it.
 - **Want it more Parm-ish?** Put a slice of fresh mozzarella on each cutlet for the last 5 minutes.
-- **Why "Orzo della Domenica":** it's "Sunday orzo," for the recipe it was born in. It's good enough to make on its own as a side any night (it just won't be Sunday about it).
 - **The butter finish has a name:** in risotto it's called *mantecatura*, from *mantecare*, "to whip until creamy." Cold butter and cheese get beaten in off the heat right before serving.
 - **What "orzo" means:** it's Italian for *barley*, because that's what the little grains look like. In Italy it's often called *risoni*, "big rice."
 - **What "panko" means:** it's Japanese. *Pan* means bread (borrowed from the Portuguese *pão*, from traders in the 1500s), and *ko* means flour or crumb. It's made from crustless bread that's baked and shredded into big, airy flakes instead of ground fine, and that's why it stays crunchier than regular breadcrumbs.

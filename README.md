@@ -20,7 +20,7 @@ grocery department, then the method, then tips.
 - [🌮 Grill Night Tacos](grill-night-tacos.md) — *Grilled Steak Tacos* · lime-chili skirt steak, quick pico, grill-charred corn tortillas
 - [⚾ World Series Nachos](world-series-nachos.md) — *Grilled Chili-Lime Chicken Sheet Pan Nachos* · grilled thighs, double-layer bake, pico + lime crema
 - [🫑 Quick Pepper Soup](quick-pepper-soup.md) — *Instant Pot Stuffed Pepper Soup*
-- [🍅 Sheet Pan Sunday](sheet-pan-sunday.md) — *Parmesan Panko Chicken with Orzo della Domenica* · burst tomato, double shallots, two-round parm finish
+- [🍅 Sheet Pan Sunday](sheet-pan-sunday.md) — *Parmesan Panko Chicken with Sunday Orzo* · burst tomato, double shallots, two-round parm finish
 - [🐉 Little Dragon Chicken](little-dragon-chicken.md) — *Creamy Tarragon-Dijon Chicken* · one skillet, thin cutlets, shallot pan sauce, crusty bread
 - [🥣 Italian Wedding Soup](italian-wedding-soup.md) — acini di pepe, parmesan chicken meatballs scooped raw straight into the broth
 - [🌿 Chickpea Chops](chickpea-chops.md) — *Paprika & Bee Balm Pork Chops with Chickpeas & Green Beans* · boneless, yard herbs, thyme-butter baste, crispy chickpeas + green beans in one Dutch oven
