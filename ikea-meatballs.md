@@ -118,21 +118,31 @@
 
 ### 6️⃣ Make the roux · ⏱ 2–3 min
 - Lower the heat to medium. If there's more than a thin film of fat in the pan, spoon off the extra. Leftover sear fat on top of the roux butter makes a greasy gravy.
-- Melt the **3 tbsp (42 g) butter** in the same skillet, then whisk in the **3 tbsp (24 g) flour**.
-- Keep whisking for **2 minutes**, until it smells toasty and turns peanut-butter tan. Cooking the flour gets rid of the raw pasty taste and adds the nutty depth that makes this taste like gravy, not white sauce.
+- Melt the **3 tbsp (42 g) butter** in the same skillet. It should foam gently, not sputter or brown fast. If it browns within seconds, the pan is still too hot, so pull it off the burner for a moment.
+- Whisk in the **3 tbsp (24 g) flour**. It looks like wet sand at first, then loosens into a smooth paste that bubbles lazily as you whisk.
+- Keep whisking for **2 minutes**. It goes from pale, to blond, to **peanut-butter tan**, and smells like toasted nuts or popcorn. Cooking the flour gets rid of the raw pasty taste and adds the nutty depth that makes this taste like gravy, not white sauce.
+- ⚠️ **Dark brown or a burnt smell means start over.** A scorched roux makes the whole gravy bitter. The brown specks from the fond are fine. It's the paste itself turning darker than peanut butter that's the problem.
 
 ### 7️⃣ Build the gravy · ⏱ 5 min
 - Pour in the **1⅓ cups broth** slowly, whisking constantly and scraping up the brown bits as you go. Adding it gradually is how you avoid lumps. If some show up anyway, keep whisking and they'll smooth out as it simmers.
+- **What to expect as you pour:**
+  - The first splash seizes into a thick, gluey paste. That's normal, so keep whisking and keep pouring
+  - About halfway, it loosens to something like pancake batter
+  - Once all the broth is in, it looks thin and watery, like milky broth. It thickens as it simmers
 - Whisk in:
   - **2 tsp soy sauce**
   - **1 tsp Dijon mustard**
-- Simmer until it coats a spoon, **2–3 minutes**.
+- Bring it to a **steady simmer**: small bubbles breaking across the whole surface, not a big rolling boil. The flour only thickens once it gets hot enough to bubble.
+- Simmer **2–3 minutes**, until it **coats a spoon**. Dip a spoon in, turn it over, and drag a finger across the back. The line should stay clean instead of running back together. It'll be about as thick as heavy cream and a light caramel color from the soy.
 - **Soy and Dijon are IKEA's official secret.** An odd pair for Swedish food, but the soy adds savory depth and that tan color, and the mustard's tang keeps the cream from tasting flat.
 - While it simmers, measure the **⅔ cup (160 g) heavy cream** into the same measuring cup.
 
 ### 8️⃣ Add the cream and finish the meatballs · ⏱ 8–10 min
-- Stir in the **⅔ cup heavy cream**. Return the meatballs and any juices from the plate.
-- Simmer gently, turning them now and then, for **8–10 minutes**. Keep it at a lazy bubble, not a hard boil. Cream gravy that boils hard can go greasy and split.
+- Stir in the **⅔ cup heavy cream**. The gravy turns a pale café-au-lait color and thins out again. That's expected, and it thickens back up as it simmers.
+- Return the meatballs and any juices from the plate.
+- Simmer gently, turning them now and then, for **8–10 minutes**. You want a **lazy bubble**: a few slow bubbles popping at the edges and between the meatballs. If the whole surface is churning, turn it down.
+- ⚠️ **Don't let it boil hard.** Cream gravy that boils hard splits. You'll see beads of oil on top and a grainy look. If it starts to happen, pull the pan off the heat and whisk in a splash of cream or broth.
+- **The gravy is done when** it coats the meatballs in a glossy layer, and a spoon dragged across the bottom of the pan leaves a trail that slowly fills back in. It thickens more on the plate, so stop a little looser than you want it.
 - 🌡️ **Done at 160°F** in the center of a meatball, or no pink when you cut one open.
 - Taste the gravy and add pepper. Hold off on salt until you've tasted, because between the soy and the meatballs it's usually already there.
 
