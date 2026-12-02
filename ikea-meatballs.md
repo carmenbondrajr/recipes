@@ -82,9 +82,10 @@
 - Knead with your hands for 1–2 minutes, until it turns sticky and stringy and pulls apart in strands.
 - **This is what makes them springy.** Salt plus kneading draws out the meat proteins, which bind everything into the tight, almost sausage-like bite IKEA meatballs have. It's the opposite of Italian meatballs, where you mix gently to keep them loose.
 
-### 3️⃣ Mix it all together · ⏱ 2 min
+### 3️⃣ Mix it all together · ⏱ 3 min
 - Add the kneaded meat to the panade bowl and mix until evenly combined, with no streaks of panade.
 - **Check the texture:** soft and a bit tacky, but a rolled test ball should hold its shape. If it slumps, see Tips.
+- **Check the salt:** microwave a **½ tsp blob** of the mix on a plate for 15–20 seconds and taste it. Bland? Work in another pinch of salt now. Once they're rolled, this is your last chance.
 
 ### 4️⃣ Scoop, roll, and chill · ⏱ 15–20 min chill
 - Set a small bowl of water next to you. Wet your hands and the **#100 scoop**.
@@ -93,7 +94,6 @@
 - ⚠️ **Don't drift bigger.** IKEA's are bite-sized, and that's a big part of the vibe: more browned surface, more gravy per bite, and they cook through fast. Weigh the first few if you want to calibrate.
 - **Chill at least 15 minutes.** The fat firms up so they hold together in the pan. Don't skip it.
 - **While they chill:**
-  - Microwave a **½ tsp blob** of the leftover mix for 15–20 seconds and taste it. Not salty enough? Season the plated meatballs with a light sprinkle now, because the mix can't be re-kneaded
   - Measure the **⅔ cup beef broth** into your measuring cup, then add **vegetable broth** up to the **1⅓ cup** line. Park it by the stove
   - Set the **3 tbsp butter**, **3 tbsp flour**, **soy sauce**, **Dijon**, and a whisk next to the stove too
 
