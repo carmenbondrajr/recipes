@@ -71,20 +71,26 @@
 
 ---
 
-### 1️⃣ Make the panade · ⏱ 5 min
-- Weigh your big mixing bowl empty and jot down the number. You'll use it in step 4 to work out how much each meatball should weigh.
-- In that bowl, stir the **½ cup (30 g) panko** into the **¼ cup (60 g) half-and-half** and let it soak. Soaked crumbs hold onto moisture while the meat cooks, which is what keeps the meatballs tender instead of dense.
-- Pulse the **½ small onion** (in chunks) and the **1 garlic clove** on **Chop** in the mini food processor, scraping down once, until it's a wet pulp. Scrape it into the panade. Pulp melts into the meat, so there are no crunchy bits of onion.
-- Stir in the **1 egg** and **½ tsp black pepper**.
-- ⚠️ **Keep the liquid at ¼ cup.** The onion pulp adds a lot of moisture too. Any more and you get a sticky mix and meatballs that fall apart in the pan.
+*Two vessels for the whole meatball mix: the **mini food processor** for the panade and **one big bowl** for the meat. Keep the scale out from the start, since you'll weigh straight into both.*
+
+### 1️⃣ Make the panade in the food processor · ⏱ 5 min
+- Pulse the **½ small onion** (in chunks) and the **1 garlic clove** on **Chop**, scraping down once, until it's a wet pulp. Pulp melts into the meat, so there are no crunchy bits of onion.
+- Set the processor bowl on the scale and weigh right in on top of the onion:
+  - **30 g (½ cup) panko**
+  - **60 g (¼ cup) half-and-half**
+  - **1 egg**
+  - **½ tsp black pepper**
+- Pulse a few times to combine, then leave it to soak while you do the meat. Soaked crumbs hold onto moisture while the meat cooks, which is what keeps the meatballs tender instead of dense.
+- ⚠️ **Keep the liquid at 60 g.** The onion pulp adds a lot of moisture too. Any more and you get a sticky mix and meatballs that fall apart in the pan.
 
 ### 2️⃣ Knead the meat until tacky · ⏱ 3 min
-- In a second bowl, add the **1 lb beef + ½ lb pork** and the **2½ tsp kosher salt**.
+- Weigh your **big mixing bowl** empty and jot down the number. You'll need it in step 4 to work out each meatball's weight.
+- Add the **1 lb beef + ½ lb pork** and the **2½ tsp kosher salt**.
 - Knead with your hands for 1–2 minutes, until it turns sticky and stringy and pulls apart in strands.
 - **This is what makes them springy.** Salt plus kneading draws out the meat proteins, which bind everything into the tight, almost sausage-like bite IKEA meatballs have. It's the opposite of Italian meatballs, where you mix gently to keep them loose.
 
 ### 3️⃣ Mix it all together · ⏱ 3 min
-- Add the kneaded meat to the panade bowl and mix until evenly combined, with no streaks of panade.
+- Scrape the panade into the meat bowl and mix until evenly combined, with no streaks of panade.
 - **Check the texture:** soft and a bit tacky, but a rolled test ball should hold its shape. If it slumps, see Tips.
 - **Check the salt:** microwave a **½ tsp blob** of the mix on a plate for 15–20 seconds and taste it. Bland? Work in another pinch of salt now. Once they're rolled, this is your last chance.
 
