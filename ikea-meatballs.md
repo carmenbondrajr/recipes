@@ -36,7 +36,7 @@
 - Dijon mustard
 - *Optional:* lingonberry jam, the classic IKEA side. Near the jams or in the international aisle. Whole-berry cranberry sauce is an easy swap
 
-*You should have at home: half-and-half (¼ cup, or whole milk), Diamond Crystal kosher salt, black pepper, all-purpose flour, neutral oil, #100 scoop*
+*You should have at home: half-and-half (¼ cup, or whole milk), Diamond Crystal kosher salt, black pepper, all-purpose flour, neutral oil, kitchen scale, parchment*
 
 ---
 
@@ -72,7 +72,8 @@
 ---
 
 ### 1️⃣ Make the panade · ⏱ 5 min
-- In a big bowl, stir the **½ cup (30 g) panko** into the **¼ cup (60 g) half-and-half** and let it soak. Soaked crumbs hold onto moisture while the meat cooks, which is what keeps the meatballs tender instead of dense.
+- Weigh your big mixing bowl empty and jot down the number. You'll use it in step 4 to work out how much each meatball should weigh.
+- In that bowl, stir the **½ cup (30 g) panko** into the **¼ cup (60 g) half-and-half** and let it soak. Soaked crumbs hold onto moisture while the meat cooks, which is what keeps the meatballs tender instead of dense.
 - Pulse the **½ small onion** (in chunks) and the **1 garlic clove** on **Chop** in the mini food processor, scraping down once, until it's a wet pulp. Scrape it into the panade. Pulp melts into the meat, so there are no crunchy bits of onion.
 - Stir in the **1 egg** and **½ tsp black pepper**.
 - ⚠️ **Keep the liquid at ¼ cup.** The onion pulp adds a lot of moisture too. Any more and you get a sticky mix and meatballs that fall apart in the pan.
@@ -87,11 +88,16 @@
 - **Check the texture:** soft and a bit tacky, but a rolled test ball should hold its shape. If it slumps, see Tips.
 - **Check the salt:** microwave a **½ tsp blob** of the mix on a plate for 15–20 seconds and taste it. Bland? Work in another pinch of salt now. Once they're rolled, this is your last chance.
 
-### 4️⃣ Scoop, roll, and chill · ⏱ 15–20 min chill
-- Set a small bowl of water next to you. Wet your hands and the **#100 scoop**.
-- **Two level scoops per meatball:** scoop twice into your wet palm and roll them into one smooth ball, about **1¼ inches / ~20 g**. Set them on a plate or sheet pan. You'll get **~45**.
-- Re-wet your hands every few balls. Wet hands keep the mix from sticking and give you smooth, round balls that brown evenly.
-- ⚠️ **Don't drift bigger.** IKEA's are bite-sized, and that's a big part of the vibe: more browned surface, more gravy per bite, and they cook through fast. Weigh the first few if you want to calibrate.
+### 4️⃣ Weigh, roll, and chill · ⏱ ~15 min, plus 15–20 min chill
+- **Find your target weight.** Weigh the full bowl, subtract the empty bowl weight, and divide by **45**. The mix is usually **870–900 g**, so it comes out around **~20 g each** (about 1¼ inches). Dividing the real total is what gets you an even 45, since the mix weighs a little different every time.
+- Put a square of parchment on the scale and tare it once. Set a small bowl of water next to you, and line a sheet pan with parchment.
+- **Pinch, weigh, roll:**
+  - Pinch off a chunk of mix with your dry hand and drop it on the scale. Top up or tear off until it reads your target
+  - Lift it off. The scale drops back to zero, so there's no re-taring between balls
+  - Roll it smooth between wet palms and set it on the sheet pan
+- **Keep one hand dry for pinching.** Sticky mix stuck to the parchment or your fingers throws off the reading.
+- Re-wet your rolling hands every few balls. Wet hands keep the mix from sticking and give you smooth, round balls that brown evenly.
+- ⚠️ **Within 2 g is close enough.** Chasing the exact gram turns 45 meatballs into 40 minutes of work. Pinch big chunks from the bowl so most balls are one grab plus a tiny top-up.
 - **Chill at least 15 minutes.** The fat firms up so they hold together in the pan. Don't skip it.
 - **While they chill:**
   - Measure the **⅔ cup beef broth** into your measuring cup, then add **vegetable broth** up to the **1⅓ cup** line. Park it by the stove
@@ -138,7 +144,7 @@
 ## Tips & Notes
 - **What ruins this: loose, mushy meatballs.** It's decided before anything hits the heat. Keep the panade liquid at ¼ cup, knead the meat with the salt until it's stringy, and chill the balls before searing.
 - **Mix too wet?** If the test ball slumps, chill the whole bowl 15 minutes and try again. Still loose? Fold in **1 tbsp panko at a time**, waiting 2 minutes between additions so the crumbs can absorb. Slightly soft is better than stiff, since a mix that's easy to roll with dry hands makes bready meatballs.
-- **Mini meatballs:** one level #100 scoop each (~10 g, the size of a grape) gets you ~90. Cute and very gravy-forward, but it's 4 batches of searing and they only need ~5 minutes in the gravy.
+- **Mini meatballs:** divide the mix by 90 instead (~10 g each, the size of a grape). A level #100 scoop also lands right at ~10 g if you'd rather skip the scale. Cute and very gravy-forward, but it's 4 batches of searing and they only need ~5 minutes in the gravy.
 - **Gravy too thick?** Splash in more broth or cream. **Too thin?** Simmer a few more minutes. It thickens as it reduces and again as it cools.
 - **Want warm spice? (the Swedish-grandma version)** IKEA's recipe is just salt and pepper, but about half the copycats add **½ tsp allspice + ¼ tsp nutmeg** to the panade, and many Swedish home cooks do too. It makes them a little sweet and cozy, like holiday food. Try it plain first, then decide next time.
 - **IKEA's oven finish:** the official method browns the meatballs, then bakes them covered at 350°F for 30 minutes before saucing. Simmering in the gravy gets you to the same place with one less dish.
