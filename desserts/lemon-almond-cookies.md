@@ -6,7 +6,7 @@
 ## Shopping List
 
 **Produce**
-- Lemon (1 large). You'll zest the whole thing
+- Lemon (1 large). You'll zest the whole thing, and juice it too if you're glazing
 
 **Dairy**
 - Large egg (1). Just the white goes in
@@ -14,7 +14,7 @@
 **Pantry / Center Aisles**
 - **Blanched almond flour (1¼ cups / 125 g).** An 8 oz bag is plenty. Look for "blanched" and "fine," because almond meal has the skins in it and bakes up crumbly
 - Whole almonds (about 2 tbsp / 10 almonds), for the tops. Skin-on or blanched both work, or use halved candied cherries instead
-- Powdered sugar (¼ cup / 30 g), for rolling
+- Powdered sugar (¼ cup / 30 g) for rolling, or ½ cup (60 g) if you're making the lemon drizzle
 - Honey (1½ tsp)
 - Vanilla extract (½ tsp)
 - Almond extract (⅛ tsp). A small bottle lasts forever, and it's what makes these taste like a bakery cookie
@@ -41,6 +41,10 @@
 - ¼ cup (30 g) powdered sugar, for rolling
 - About 10 whole almonds
 
+*Optional lemon drizzle*
+- ¼ cup (30 g) powdered sugar
+- 1–1½ tsp lemon juice, from the zested lemon
+
 ---
 
 ### 1️⃣ Set up · ⏱ 5 min
@@ -58,7 +62,7 @@
   - **1¼ cups (125 g) blanched almond flour**
   - **½ cup (100 g) granulated sugar**
   - **⅛ tsp kosher salt**
-  - **Zest of 1 large lemon**
+  - **Zest of 1 large lemon**. If you're making the drizzle, hang on to the bare lemon for its juice
 - Rub the zest into the dry mix with your fingertips for a few seconds. The sugar grinds against the zest and releases its oils, so the whole batch tastes more like lemon.
 - Pour in the egg white mix, **holding back about 1 tsp** in the small bowl. Egg sizes and almond flour brands vary, and it's easy to add liquid but impossible to take it out.
 - Stir with a sturdy spoon until no dry patches remain. It'll seem too dry at first, so finish by squeezing it together with your hand.
@@ -83,6 +87,13 @@
 ### 6️⃣ Cool on the pan · ⏱ 20 min
 - Leave them on the pan for at least **20 minutes** before moving them. They're fragile when hot, and the warm pan finishes setting the centers.
 - They're great the same day, and even chewier the next.
+
+### 7️⃣ Lemon drizzle (optional) · ⏱ 5 min, plus 20 min to set
+- Wait until the cookies are **completely cool**. On warm cookies, the glaze melts and soaks in instead of sitting on top.
+- In a small bowl, stir **¼ cup (30 g) powdered sugar** with **1 tsp lemon juice** until smooth. Add more juice a few drops at a time, up to **1½ tsp**, until it falls off the fork in a thick ribbon, like honey.
+- Dip a fork in the glaze and wave it back and forth over the cookies in quick zigzags. Thin lines add a sharp, tangy hit and let the snowy crackle show through, where a full coat would hide it.
+- Leave them for **20 minutes** until the glaze sets into a thin, crisp shell.
+- ⚠️ **Runny glaze soaks in and disappears.** If it drips off the fork in a thin stream, stir in more powdered sugar a spoonful at a time.
 
 ---
 
