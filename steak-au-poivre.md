@@ -1,7 +1,7 @@
 # 🔥 Steak au Poivre
 ### Peppercorn-Crusted Steak with Brandy Cream Sauce, Mash & Green Beans
 
-*Serves 1, ~1 hour. A crust of cracked black pepper on a seared NY strip, then brandy flambéed in the same pot and simmered into a shallot cream sauce with all the peppery browned bits. Served with buttery mashed potatoes to soak up the sauce and green beans roasted in the oven. You need a Dutch oven, a small saucepan, a sheet pan, a potato masher (or a sturdy fork), a long lighter or long matches, and an instant-read thermometer. Heat is given as numbers on the stove dial.*
+*Serves 1, ~1 hour. A crust of cracked black pepper on a seared NY strip, then brandy flambéed in the same pot and simmered into a shallot cream sauce with all the peppery browned bits. Served with buttery mashed potatoes to soak up the sauce, plus green beans and burst cherry tomatoes roasted together on one sheet pan. You need a Dutch oven, a small saucepan, a sheet pan, a potato masher (or a sturdy fork), a long lighter or long matches, and an instant-read thermometer. Heat is given as numbers on the stove dial.*
 
 ## Shopping List
 
@@ -11,6 +11,7 @@
   - **Easy pivot:** a small tray of premade mashed potatoes from the refrigerated case (look for a short ingredient list). Skip Steps 2 and 4 and microwave it right before plating
 - **Green beans, ~6 oz** (a big handful). Look for ones that snap instead of bending
   - **Pivots:** broccolini or thin asparagus roast the same way in the same time
+- **Cherry tomatoes, ~1 cup / 5 oz** (about half a pint). Grape tomatoes work too, but cherry tomatoes are rounder and juicier, so they burst more dramatically
 
 **Meat**
 - **1 NY strip steak, ~1¼ inch thick, 10–12 oz**
@@ -57,10 +58,11 @@
 - 2 tbsp (28 g) butter
 - ¼ cup (60 mL) heavy cream
 
-*Green beans*
+*Green beans & tomatoes*
 - ~6 oz (170 g) green beans, trimmed
-- 1 tsp neutral oil
-- Pinch of kosher salt
+- ~1 cup (5 oz / 140 g) cherry tomatoes
+- 2 tsp neutral oil
+- 2 pinches of kosher salt
 
 ---
 
@@ -81,7 +83,7 @@
 - Put the **1 tbsp peppercorns** in a zip-top bag (or fold them in parchment) and crush them under the bottom of a heavy pot or pan. Rock it and press, don't pound, or they'll scatter everywhere.
 - You want **coarse pieces**: most peppercorns split into halves and quarters, a few left nearly whole. That's what gives a crunchy crust with pops of heat instead of a wall of burn.
 - Shake them in a fine-mesh strainer over the sink to get rid of the fine dust. **The dust is what makes au poivre harsh.** It scorches in the pan and tastes acrid instead of warm and floral.
-- Trim the **6 oz green beans**, then pat them dry and toss them in a bowl with **1 tsp oil** and a **pinch of salt**. Dry beans blister. Wet ones steam.
+- Trim the **6 oz green beans** and pat them and the **1 cup cherry tomatoes** dry. Toss them together in a bowl with **2 tsp oil** and **2 pinches of salt**. Dry vegetables blister. Wet ones steam.
 - Mince the **shallot**.
 - Set out the sauce stuff next to the stove: **brandy**, **broth**, **cream**, **Dijon**, the **long lighter**, **2 tbsp butter**, tongs, a spoon, the thermometer, and the **pot lid** in case you need to smother the flambé. You'll measure each liquid into your one measuring cup as you go.
 
@@ -93,9 +95,10 @@
 - Put the lid on and leave it on the turned-off burner. It stays hot for a good 20 minutes. If it stiffens up, stir in a splash of cream right before serving.
 - ⚠️ **Never use a blender or food processor.** They break the potato starch apart and turn it into glue.
 
-### 5️⃣ Preheat the pot, beans in the oven · ⏱ 5 min
+### 5️⃣ Preheat the pot, veg in the oven · ⏱ 5 min
 - Set the empty Dutch oven on **6** for a solid 5 minutes. Heavy pots heat slowly and unevenly at first, and a fully hot pot makes the crust.
-- Pull out the hot sheet pan, spread the **green beans** on it in a single layer, and slide it back in. They roast for **12–15 minutes**, which is about how long the steak and sauce take. Shake the pan once if you think of it.
+- Pull out the hot sheet pan, spread the **green beans and tomatoes** on it in a single layer, and slide it back in. They roast for **12–15 minutes**, which is about how long the steak and sauce take. Shake the pan once if you think of it.
+- The tomatoes will wrinkle, blister, and then split and slump, leaking sweet juice onto the pan. That's exactly what you want. The heat concentrates their sugars, so they taste almost jammy.
 - While the pot heats, press the **cracked pepper** firmly onto **both flat faces** of the steak, leaving the edges bare. Really press it in with your palm so it sticks and doesn't fall off in the pot.
 
 ### 6️⃣ Sear the steak · ⏱ 8–10 min
@@ -129,10 +132,11 @@
 - ⚠️ **Too thick or greasy-looking?** It reduced too far. Whisk in a splash of broth or water and it'll come right back together.
 
 ### 🔟 Plate it
-- Pull the green beans when they're bright green with dark blistered spots and just tender. If they finished early, they're fine sitting on the pan.
+- Pull the pan when the beans are bright green with dark blistered spots and just tender, and most of the tomatoes have burst. If they finished early, they're fine sitting on the pan.
+- Scrape the beans and tomatoes onto the plate, juices and all. The tomato juice on the pan is too good to leave behind.
 - Slice the steak **against the grain** (across the visible lines of muscle) about ½ inch thick, or leave it whole for the classic bistro look.
 - Give the mash a stir and pile it next to the steak. Pour the sauce over the steak and let it run into the mash. That's the whole point of the mash. 🥔
-- Finish with a little sea salt from the grinder on the cut meat and the beans.
+- Finish with a little sea salt from the grinder on the cut meat and the veg.
 
 ---
 
@@ -144,6 +148,7 @@
 - **Anise twist:** swap 1 tbsp of the brandy for Pernod or another pastis. The licorice and black pepper are surprisingly lovely together. Flambé them together just the same.
 - **Green peppercorn version:** stir 1 tbsp brined green peppercorns (in a jar near the capers) into the sauce with the cream. That's *steak au poivre vert*, softer and fruitier, with little pops of heat.
 - **Cognac vs. brandy:** cognac is brandy from one specific region of France, made under strict rules. Any decent brandy you already have is perfect here.
+- **Why tomatoes work here:** their sweetness and acidity cut through the rich cream sauce and the pepper's heat. It's the same reason a steakhouse plate often comes with a broiled tomato half.
 - **Frites night instead:** skip the mash and beans and roast frozen fries on the preheated sheet pan at the bag's highest temperature, timed to finish with the sauce.
 - **The name:** *au poivre* is just French for "with pepper". The dish shows up in French bistros around the early 1900s, and several Parisian and Normandy chefs claimed to have invented it, so no one really knows who did.
 - **Why flambé at all?** Mostly for flavor and a little showing off. The flame burns off some alcohol and caramelizes some of the sugars, so the sauce tastes rounder than if you'd just simmered it. In mid-century American steakhouses, waiters flambéed it tableside as a show.

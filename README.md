@@ -33,7 +33,7 @@ grocery department, then the method, then tips.
 - [🐷 Pulled Porchetta](pulled-porchetta.md) — *Instant Pot Fennel-Rosemary Pulled Pork Sandwiches* · crunchy celery-fennel relish, provolone, Italian kaiser rolls, makes 4
 - [🍆 Bruschette alla Parmigiana](bruschette-alla-parmigiana.md) — *Eggplant Parmesan on Crispy Garlic Toast* · makes 8, roasted eggplant, sauce + eggplant keep for snack-sized batches
 - [🥩 Friday Frites](steak-frites-bearnaise.md) — *Steak Frites with Béarnaise* · butter-basted NY strip, classic tarragon béarnaise, oven frozen fries
-- [🔥 Steak au Poivre](steak-au-poivre.md) — *Peppercorn-Crusted Steak with Brandy Cream Sauce* · serves 1, Dutch oven, flambé, Yukon mash + roasted green beans
+- [🔥 Steak au Poivre](steak-au-poivre.md) — *Peppercorn-Crusted Steak with Brandy Cream Sauce* · serves 1, Dutch oven, flambé, Yukon mash, roasted green beans + burst cherry tomatoes
 
 ## Desserts
 
