@@ -1,7 +1,7 @@
 # 🥩 Friday Frites
 ### Steak Frites with Béarnaise
 
-*Serves 2, ~1 hour. Butter-basted NY strips with a classic tarragon béarnaise, the warm butter-and-egg-yolk sauce of French bistros, plus oven-crisped frozen fries. You need a 12-inch cast iron skillet, a small saucepan with a metal or glass bowl that sits on top, a whisk, a fine-mesh strainer, a sheet pan, and an instant-read thermometer. Heat is given as numbers on the stove dial.*
+*Serves 2, ~1 hour. Butter-basted NY strips with a classic tarragon béarnaise, the warm butter-and-egg-yolk sauce of French bistros, plus oven-crisped frozen fries. You need a Dutch oven (the 10-inch one works), a small saucepan with a metal or glass bowl that sits on top, a whisk, a fine-mesh strainer, a sheet pan, and an instant-read thermometer. Heat is given as numbers on the stove dial.*
 
 ## Shopping List
 
@@ -111,19 +111,24 @@
 - ⚠️ **Breaking:** if it looks greasy, with butter pooling on top or the sauce turning thin and curdled-looking, the butter went in too fast. **Rescue:** whisk 1 fresh yolk with 1 tsp water in a clean bowl, then whisk the broken sauce into it a few drops at a time. It'll come back together, promise.
 - **Hold it:** set the bowl back over the pot **with the burner off**. The leftover warm water keeps it ready to serve for up to an hour. Give it a whisk now and then, and if it thickens too much, loosen it with a few drops of warm water.
 
-### 5️⃣ Preheat the skillet · ⏱ 5 min
-- Put the cast iron on **7** for a solid 5 minutes. Cast iron heats slowly and unevenly at first, and a fully hot pan is what makes the crust.
-- Set the **3 tbsp butter**, **3 smashed garlic cloves**, **thyme sprigs**, tongs, a spoon and the thermometer next to the stove. The baste goes fast.
+### 5️⃣ Preheat the Dutch oven · ⏱ 5 min
+- Set the empty Dutch oven on **6** for a solid 5 minutes. Heavy pots heat slowly and unevenly at first, and a fully hot pot is what makes the crust. Enameled cast iron doesn't like the highest heat, but it holds so much of it that 6 still gives you a great sear.
+- Check the fit: set both steaks (still raw) on the bottom of the cold pot before you heat it, or eyeball it. The flat bottom is smaller than the rim. If they'd touch, plan on searing them **one at a time**.
+- Set the **3 tbsp butter**, **3 smashed garlic cloves**, **thyme sprigs**, tongs, a spoon, a heatproof bowl and the thermometer next to the stove. The baste goes fast, and tongs are much easier than a spatula in a deep pot.
 
-### 6️⃣ Sear the steaks · ⏱ 8–12 min
-- Add the **1 tbsp oil**. When it shimmers and the first wisp of smoke appears, it's ready.
-- **Render the fat cap first:** hold both steaks upright on their fat edge with tongs for **1–2 minutes**, until that strip of fat is golden and sizzling. It gives you crispy fat instead of a chewy rubbery edge, and the melted fat helps the sear.
-- Lay them down flat, away from you so the oil doesn't splash toward you, with space between them.
+### 6️⃣ Sear the steaks · ⏱ 8–16 min
+- Add the **1 tbsp oil**. When it shimmers and moves easily across the pot like water, it's ready.
+- **Render the fat cap first:** stand the steaks upright on their fat edge for **1–2 minutes**, leaning them against the pot wall or each other, until that strip of fat is golden and sizzling. It gives you crispy fat instead of a chewy rubbery edge, and the melted fat helps the sear.
+- Lay them down flat, away from you so the oil doesn't splash toward you, **without touching**. Steaks that touch trap steam between them and turn gray instead of browning.
 - **Flip every minute or so.** Frequent flipping cooks the steak more evenly from edge to center and still builds a great crust. Each side should look a deeper brown every time it comes up: golden, then mahogany.
-- ⚠️ **Smoke is normal, burning isn't.** A steady wisp is right. If it's billowing or the oil smells acrid, drop to **6**. Open a window before you start, because your smoke alarm will have opinions.
+- Sear until both sides have a deep brown crust and the steak reads about **115°F**, about **6–8 minutes**.
+- **Searing one at a time?** Move the first steak to a plate when it hits 115°F and sear the second the same way. The first one gets warmed back up in the baste.
+- ⚠️ **Watch the heat.** A little smoke is normal, but billowing smoke or an acrid smell means it's too hot. Lift the pot off the burner for a moment, because a Dutch oven holds so much heat that turning the dial down takes minutes to make a difference. Open a window before you start, because your smoke alarm will have opinions.
 
 ### 7️⃣ Baste with garlic-thyme butter · ⏱ 1–3 min
-- Once both sides have a deep brown crust and the steaks read about **115°F**, turn the dial down to **5**.
+- Lift the pot off the burner and take out the steak(s).
+- ⚠️ **Drain the oil.** Tilt the pot and spoon out every bit of oil you can into the heatproof bowl, leaving the browned bits behind. Leftover sear oil makes the baste greasy instead of rich, and the butter won't foam properly.
+- Set the pot back on **4** and return **both steaks**. They can be snug now, since crowding only matters during the sear.
 - Add the **3 tbsp butter**, the **garlic** and the **thyme**. It'll foam up immediately.
 - Tilt the pan toward you so the butter pools, and spoon it over the steaks over and over. The butter turns nutty brown in about a minute and smells like toasted hazelnuts. It finishes the crust and soaks the garlic and thyme flavor in.
 - 🌡️ **Pull the steaks at 125°F** in the thickest part for medium-rare. They'll coast up to about 130–135°F as they rest. For medium, pull at 135°F.
@@ -143,11 +148,12 @@
 
 ## Tips & Notes
 - **What ruins this: rushing the béarnaise.** Heat that's too high, or butter added too fast. Slow and gentle wins, and both failures can be fixed (see Step 4). Your first one might take a rescue, and that's totally normal.
-- **What else ruins it: gray steak.** If the pan isn't hot enough or the steak is wet, you get a gray band and no crust. Dry steak, ripping-hot cast iron.
+- **What else ruins it: gray steak.** If the pan isn't hot enough or the steak is wet, you get a gray band and no crust. Dry steak, a fully preheated pot, and no crowding during the sear.
 - **Why béarnaise works:** egg yolks contain lecithin, an emulsifier that coats tiny droplets of butter and keeps them suspended in the reduction's water. Too much heat cooks the proteins (scrambled). Too much butter at once overwhelms the lecithin (broken).
 - **No wine?** Use ⅓ cup vinegar plus 2–3 tbsp water for the reduction. It comes out a little sharper. The squeeze of lemon at the end helps balance it.
 - **Leftover béarnaise** doesn't reheat well, because it breaks. Instead, refrigerate it: it sets up like a tarragon compound butter. Melt a spoonful on hot steak, potatoes, eggs or roasted vegetables. It's amazing on a breakfast sandwich.
 - **Leftover tarragon?** Make 🐉 Little Dragon Chicken this week.
+- **Got a 12-inch cast iron or stainless skillet later?** Both steaks fit in one round, and you can sear on **7**. It's also easier to flip and baste with low sides.
 - **A thermos trick:** if you want the béarnaise done way ahead, pour it into a thermos rinsed with hot water. It holds for a couple of hours.
 - **Want a pan sauce too?** After the steaks come out, a splash of cognac or brandy in the hot pan scrapes up the fond. That's the start of steak au poivre territory, for another Friday.
 - **The name:** béarnaise is named after **Béarn**, a region in southwest France and the birthplace of King Henri IV, but it was invented nowhere near there. It was created around 1836 at *Le Pavillon Henri IV*, a restaurant in Saint-Germain-en-Laye just outside Paris. The chef named it in honor of the king's home region.
