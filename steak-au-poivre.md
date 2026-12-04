@@ -143,6 +143,7 @@
 ## Tips & Notes
 - **What ruins this: pepper dust.** Finely ground pepper burns and tastes harsh. Coarsely cracked, sifted peppercorns toast into something warm and floral. Step 2 is the whole secret.
 - **What else ruins it: a gray, steamed steak.** Dry it well, preheat the pot fully, and don't fuss with it for the first 3 minutes on each side.
+- **Cook the strip whole.** Cutting it in half doesn't speed anything up, since cook time depends on thickness, not length. It just adds cut edges that don't brown. If 10–12 oz is more than you want, cut it in half **raw** and save the other piece for another night. The half you cook takes about the same time.
 - **Pepper crust falling off?** Press harder, or smear a very thin layer of Dijon on the steak before the pepper. It works like glue and disappears into the flavor.
 - **No booze?** Skip the flambé and use ½ cup beef broth plus a splash of Worcestershire. It's less sweet and complex, but still a great peppercorn cream sauce.
 - **Anise twist:** swap 1 tbsp of the brandy for Pernod or another pastis. The licorice and black pepper are surprisingly lovely together. Flambé them together just the same.
