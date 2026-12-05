@@ -1,7 +1,7 @@
 # 🫘 Venerdì Ceci
 ### Roman Pasta e Ceci with Pepperoni, Rosemary & Parmesan
 
-*One Dutch oven, ~50 minutes, makes about 4 hearty bowls (~3 qt): dinner tonight plus a few days of lunches. Diced pepperoni renders into a spicy orange oil, then come rosemary and garlic, chickpeas simmered in broth until soft and half mashed so the broth turns creamy, and the pasta cooked right in the pot. It costs about $4 a bowl. Heat is given as numbers on the stove dial.*
+*One Dutch oven, ~50 minutes, makes about 4 hearty bowls (~3 qt): dinner tonight plus a few days of lunches. Diced pepperoni renders into a spicy orange oil, then come rosemary and garlic, chickpeas simmered in broth until soft and half mashed so the broth turns creamy, and the pasta cooked right in the pot. It costs about $4.50 a bowl. Heat is given as numbers on the stove dial.*
 
 ## Shopping List
 
@@ -15,9 +15,9 @@
 - Garlic (1 head)
 
 **Meat / Deli**
-- **Pepperoni stick (5 oz / 140 g)**
+- **Pepperoni stick (7–8 oz / 200–225 g).** Use the whole stick, whatever size you find in that range
   - Get a stick, not sliced, so you can dice it into chunky little cubes. They stay meaty and chewy in the stew, while thin slices go floppy
-  - Only sliced on the shelf? A 5 oz bag works. Cut the slices into quarters
+  - Only sliced on the shelf? Get about 8 oz of bagged slices and cut them into quarters
 
 **Dairy**
 - **Parmesan wedge with the rind on (~4 oz / 115 g).** The rind goes into the pot and adds a deep, savory flavor for almost nothing
@@ -40,12 +40,12 @@
 
 *The pepperoni*
 - 1 tbsp (14 g) olive oil
-- 5 oz (140 g) pepperoni stick, diced into ¼-inch cubes
+- 1 pepperoni stick (7–8 oz / 200–225 g), diced into ¼-inch cubes
 
 *The soffritto*
 - 1 medium yellow onion, roughly chopped small
 - 3 medium carrots, roughly chopped small
-- ½ tsp Diamond Crystal kosher salt
+- ¼ tsp Diamond Crystal kosher salt
 
 *The aromatics*
 - 4 garlic cloves, thinly sliced
@@ -68,11 +68,11 @@
 
 ### 1️⃣ Prep into bowls · ⏱ ~15 min
 - Chop everything before the burner goes on, and group it by **when it hits the pot**, so each step is one dump.
-- **Bowl 1, the pepperoni:** dice the **5 oz pepperoni stick** into **¼-inch cubes**, about chickpea-sized, so every spoonful gets some. Peel off the casing first if it's thick and papery.
+- **Bowl 1, the pepperoni:** dice the **whole 7–8 oz pepperoni stick** into **¼-inch cubes**, about chickpea-sized, so every spoonful gets some. Peel off the casing first if it's thick and papery.
 - **Bowl 2, the soffritto:**
   - **1 onion**, small rough chop
   - **3 carrots**, small rough chop, about chickpea-sized so they fit on a spoon. They don't need to be neat, because they melt into the stew
-  - **½ tsp kosher salt** sprinkled on top. That's less than you might expect, because the pepperoni brings plenty of salt
+  - **¼ tsp kosher salt** sprinkled on top. That's just a pinch, because a whole stick of pepperoni brings plenty of salt
 - **Bowl 3, the aromatics:**
   - **4 garlic cloves**, thinly sliced
   - **2 tsp rosemary**, minced until it's almost powdery. Strip the needles off the stems, bunch them tight, and rock your knife through them for a full minute, regathering the pile as you go. A pinch of the soffritto's salt on the board helps the knife grip. Long pieces of needle are what get stuck in your teeth, so keep going until there are none left
@@ -81,9 +81,9 @@
 - **Next to the stove:** the open **broth carton**, the **Parmesan rind**, the **1 cup water** in your measuring cup, **8 oz ditalini** (half the box, about 1⅓ cups), and a **potato masher** (or a sturdy wooden spoon).
 - Grate the **1 oz Parmesan** for the finish now too. Use the wedge, and save the rind for the pot.
 
-### 2️⃣ Render the pepperoni · ⏱ ~5 min
+### 2️⃣ Render the pepperoni · ⏱ ~6–7 min
 - Set the Dutch oven on **4** with the **1 tbsp olive oil**, and add **Bowl 1** right away, before the pot gets hot. Starting gently lets the fat melt out before the outsides burn.
-- Stir now and then. Within a few minutes the oil turns bright orange and smells spicy, and the cubes darken at the edges and shrink a little. That orange oil seasons everything that follows, which is why the recipe doesn't need red pepper flakes.
+- Stir now and then. With this much pepperoni there'll be a good pool of fat. Within a few minutes the oil turns bright orange and smells spicy, and the cubes darken at the edges and shrink a little. That orange oil seasons everything that follows, which is why the recipe doesn't need red pepper flakes.
 - **Leave the pepperoni in the pot.** It softens as it simmers, so it stays a meaty, chewy bite and spices up the broth.
 - ⚠️ **Brick-red edges are good. Black edges are bitter.** If they're darkening fast, move on to the soffritto right away, because the onion's moisture cools the pot.
 
