@@ -34,7 +34,7 @@ grocery department, then the method, then tips.
 - [🍆 Bruschette alla Parmigiana](bruschette-alla-parmigiana.md) — *Eggplant Parmesan on Crispy Garlic Toast* · makes 8, roasted eggplant, sauce + eggplant keep for snack-sized batches
 - [🥩 Friday Frites](steak-frites-bearnaise.md) — *Steak Frites with Béarnaise* · butter-basted NY strip, classic tarragon béarnaise, oven frozen fries
 - [🔥 Steak au Poivre](steak-au-poivre.md) — *Peppercorn-Crusted Steak with Brandy Cream Sauce* · serves 1, Dutch oven, flambé, Yukon mash + steamed green beans
-- [🫘 Venerdì Ceci](venerdi-ceci.md) — *Roman Pasta e Ceci* · cheap (~$3/bowl), one Dutch oven, half-mashed chickpeas make it creamy, rosemary + Parm rind, makes 4
+- [🫘 Venerdì Ceci](venerdi-ceci.md) — *Roman Pasta e Ceci with Pepperoni* · cheap (~$4/bowl), one Dutch oven, diced pepperoni + half-mashed chickpeas, rosemary + Parm rind, makes 4
 
 ## Desserts
 
