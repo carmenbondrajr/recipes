@@ -1,7 +1,7 @@
 # 🔥 Steak au Poivre
 ### Peppercorn-Crusted Steak with Brandy Cream Sauce, Mash & Green Beans
 
-*Serves 1, ~1 hour. A crust of cracked black pepper on a seared NY strip, then brandy flambéed in the same pot and simmered into a shallot cream sauce with all the peppery browned bits. Served with buttery mashed potatoes to soak up the sauce, plus green beans and burst cherry tomatoes roasted together on one sheet pan. You need a Dutch oven, a small saucepan, a sheet pan, a potato masher (or a sturdy fork), a long lighter or long matches, and an instant-read thermometer. Heat is given as numbers on the stove dial.*
+*Serves 1, ~1 hour. A crust of cracked black pepper on a seared NY strip, then brandy flambéed in the same pot and simmered into a shallot cream sauce with all the peppery browned bits. Served with buttery mashed potatoes to soak up the sauce and plain steamed green beans for a fresh, snappy contrast. You need a Dutch oven, a small saucepan, a potato masher (or a sturdy fork), a long lighter or long matches, and an instant-read thermometer. Heat is given as numbers on the stove dial.*
 
 ## Shopping List
 
@@ -9,9 +9,7 @@
 - Shallot (1 small)
 - **Yukon Gold potatoes, ~10 oz** (2 medium). Yukons are naturally buttery and mash creamy without getting gluey
   - **Easy pivot:** a small tray of premade mashed potatoes from the refrigerated case (look for a short ingredient list). Skip Steps 2 and 4 and microwave it right before plating
-- **Green beans, ~6 oz** (a big handful). Look for ones that snap instead of bending
-  - **Pivots:** broccolini or thin asparagus roast the same way in the same time
-- **Cherry tomatoes, ~1 cup / 5 oz** (about half a pint). Grape tomatoes work too, but cherry tomatoes are rounder and juicier, so they burst more dramatically
+- **Steam-in-bag green beans** (one 10–12 oz bag, in the produce section or the freezer aisle). Cook the whole bag, eat what you want, and the rest reheat fine
 
 **Meat**
 - **1 NY strip steak, ~1¼ inch thick, 10–12 oz**
@@ -58,11 +56,9 @@
 - 2 tbsp (28 g) butter
 - ¼ cup (60 mL) heavy cream
 
-*Green beans & tomatoes*
-- ~6 oz (170 g) green beans, trimmed
-- ~1 cup (5 oz / 140 g) cherry tomatoes
-- 2 tsp neutral oil
-- 2 pinches of kosher salt
+*Green beans*
+- 1 steam-in-bag of green beans (10–12 oz)
+- Sea salt from the grinder
 
 ---
 
@@ -73,7 +69,6 @@
 - ⚠️ **Avoid the in-between (5–30 minutes).** That's when the salt has pulled moisture to the surface but the steak hasn't reabsorbed it yet, so it steams instead of searing.
 
 ### 2️⃣ Start the potatoes · ⏱ 5 min, then 15–20 min simmering
-- Heat the oven to **425°F** with the empty sheet pan inside, for the green beans later. A preheated pan sears the beans like a griddle.
 - Peel the **~10 oz potatoes** and cut them into **1½-inch chunks**, all about the same size so they finish at the same time.
 - Put them in the small saucepan and cover with **cold water** by about an inch, then add **1 tsp kosher salt**. Starting cold cooks the chunks evenly. In boiling water, the outsides turn mushy before the centers are done.
 - Bring to a boil on **7**, then turn down to **5** for a steady simmer, with small bubbles all over the surface, not a rolling boil.
@@ -83,7 +78,6 @@
 - Put the **1 tbsp peppercorns** in a zip-top bag (or fold them in parchment) and crush them under the bottom of a heavy pot or pan. Rock it and press, don't pound, or they'll scatter everywhere.
 - You want **coarse pieces**: most peppercorns split into halves and quarters, a few left nearly whole. That's what gives a crunchy crust with pops of heat instead of a wall of burn.
 - Shake them in a fine-mesh strainer over the sink to get rid of the fine dust. **The dust is what makes au poivre harsh.** It scorches in the pan and tastes acrid instead of warm and floral.
-- Trim the **6 oz green beans** and pat them and the **1 cup cherry tomatoes** dry. Toss them together in a bowl with **2 tsp oil** and **2 pinches of salt**. Dry vegetables blister. Wet ones steam.
 - Mince the **shallot**.
 - Set out the sauce stuff next to the stove: **brandy**, **broth**, **cream**, **Dijon**, the **long lighter**, **2 tbsp butter**, tongs, a spoon, the thermometer, and the **pot lid** in case you need to smother the flambé. You'll measure each liquid into your one measuring cup as you go.
 
@@ -95,10 +89,8 @@
 - Put the lid on and leave it on the turned-off burner. It stays hot for a good 20 minutes. If it stiffens up, stir in a splash of cream right before serving.
 - ⚠️ **Never use a blender or food processor.** They break the potato starch apart and turn it into glue.
 
-### 5️⃣ Preheat the pot, veg in the oven · ⏱ 5 min
+### 5️⃣ Preheat the pot · ⏱ 5 min
 - Set the empty Dutch oven on **6** for a solid 5 minutes. Heavy pots heat slowly and unevenly at first, and a fully hot pot makes the crust.
-- Pull out the hot sheet pan, spread the **green beans and tomatoes** on it in a single layer, and slide it back in. They roast for **12–15 minutes**, which is about how long the steak and sauce take. Shake the pan once if you think of it.
-- The tomatoes will wrinkle, blister, and then split and slump, leaking sweet juice onto the pan. That's exactly what you want. The heat concentrates their sugars, so they taste almost jammy.
 - While the pot heats, press the **cracked pepper** firmly onto **both flat faces** of the steak, leaving the edges bare. Really press it in with your palm so it sticks and doesn't fall off in the pot.
 
 ### 6️⃣ Sear the steak · ⏱ 8–10 min
@@ -126,17 +118,17 @@
 
 ### 9️⃣ Finish the cream sauce · ⏱ 4–5 min
 - Pour the **¼ cup beef broth** into the measuring cup and then into the pot. Simmer on **5** for about **1–2 minutes**, until it's reduced by about half. You'll see it bubbling hard and turning syrupy at the edges.
+- Pop the **green bean bag** in the microwave now, following the package time (usually 3–5 minutes). They'll be done right when the sauce is.
 - Pour in the **⅓ cup heavy cream** and whisk in the **1 tsp Dijon**. It'll look pale and thin at first. That's normal.
 - Simmer at a lively bubble for **2–3 minutes**, until it turns a light caramel-tan and **coats the back of a spoon**. A finger swiped across the spoon should leave a clean line that doesn't fill back in.
 - Pour in the **resting juices** from the steak plate and stir. Taste, and add a pinch of salt if it needs it. The pepper bits in the sauce bring the heat, so it shouldn't need extra pepper.
 - ⚠️ **Too thick or greasy-looking?** It reduced too far. Whisk in a splash of broth or water and it'll come right back together.
 
 ### 🔟 Plate it
-- Pull the pan when the beans are bright green with dark blistered spots and just tender, and most of the tomatoes have burst. If they finished early, they're fine sitting on the pan.
-- Scrape the beans and tomatoes onto the plate, juices and all. The tomato juice on the pan is too good to leave behind.
+- Open the green bean bag carefully (the steam is hot) and pile some beans on the plate. Keep them plain: a little sea salt is all they need. They're the fresh, crisp bite between rich forkfuls.
 - Slice the steak **against the grain** (across the visible lines of muscle) about ½ inch thick, or leave it whole for the classic bistro look.
 - Give the mash a stir and pile it next to the steak. Pour the sauce over the steak and let it run into the mash. That's the whole point of the mash. 🥔
-- Finish with a little sea salt from the grinder on the cut meat and the veg.
+- Finish with a little sea salt from the grinder on the cut meat and the beans.
 
 ---
 
@@ -149,7 +141,7 @@
 - **Anise twist:** swap 1 tbsp of the brandy for Pernod or another pastis. The licorice and black pepper are surprisingly lovely together. Flambé them together just the same.
 - **Green peppercorn version:** stir 1 tbsp brined green peppercorns (in a jar near the capers) into the sauce with the cream. That's *steak au poivre vert*, softer and fruitier, with little pops of heat.
 - **Cognac vs. brandy:** cognac is brandy from one specific region of France, made under strict rules. Any decent brandy you already have is perfect here.
-- **Why tomatoes work here:** their sweetness and acidity cut through the rich cream sauce and the pepper's heat. It's the same reason a steakhouse plate often comes with a broiled tomato half.
-- **Frites night instead:** skip the mash and beans and roast frozen fries on the preheated sheet pan at the bag's highest temperature, timed to finish with the sauce.
+- **Keep the veg plain.** With a sauce this rich, a clean, juicy green vegetable balances the plate better than anything roasted or sauced. Roasted burst tomatoes were tried and didn't fit.
+- **Frites night instead:** skip the mash and beans and roast frozen fries on a sheet pan preheated in the oven at the bag's highest temperature, timed to finish with the sauce.
 - **The name:** *au poivre* is just French for "with pepper". The dish shows up in French bistros around the early 1900s, and several Parisian and Normandy chefs claimed to have invented it, so no one really knows who did.
 - **Why flambé at all?** Mostly for flavor and a little showing off. The flame burns off some alcohol and caramelizes some of the sugars, so the sauce tastes rounder than if you'd just simmered it. In mid-century American steakhouses, waiters flambéed it tableside as a show.
