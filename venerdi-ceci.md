@@ -43,8 +43,8 @@
 - 5 oz (140 g) pepperoni stick, diced into ¼-inch cubes
 
 *The soffritto*
-- 1 medium yellow onion, finely diced
-- 3 medium carrots, finely diced
+- 1 medium yellow onion, roughly chopped small
+- 3 medium carrots, roughly chopped small
 - ½ tsp Diamond Crystal kosher salt
 
 *The aromatics*
@@ -70,8 +70,8 @@
 - Chop everything before the burner goes on, and group it by **when it hits the pot**, so each step is one dump.
 - **Bowl 1, the pepperoni:** dice the **5 oz pepperoni stick** into **¼-inch cubes**, about chickpea-sized, so every spoonful gets some. Peel off the casing first if it's thick and papery.
 - **Bowl 2, the soffritto:**
-  - **3 carrots**, cut into 1-inch chunks and pulsed on **Chop** in the mini food processor until they're about chickpea-sized
-  - **1 onion**, quartered and pulsed the same way. Stop while you can still see separate pieces, because past that it turns watery
+  - **1 onion**, small rough chop
+  - **3 carrots**, small rough chop, about chickpea-sized so they fit on a spoon. They don't need to be neat, because they melt into the stew
   - **½ tsp kosher salt** sprinkled on top. That's less than you might expect, because the pepperoni brings plenty of salt
 - **Bowl 3, the aromatics:**
   - **4 garlic cloves**, thinly sliced
