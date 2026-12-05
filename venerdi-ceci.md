@@ -6,12 +6,12 @@
 ## Shopping List
 
 **From the yard**
-- Fresh rosemary (1–2 sprigs, enough for 2 tsp chopped leaves)
-  - If the yard's done for the season, buy a small pack, or use **¾ tsp dried rosemary** crumbled fine
+- Fresh rosemary (2 sprigs, ~4 inches each)
+  - If the yard's done for the season, buy a small pack, or use **¾ tsp dried rosemary** crumbled to a powder between your fingers
 
 **Produce**
 - Yellow onion (1 medium)
-- Carrot (1 medium, or ~6 baby carrots)
+- Carrots (3 medium, about 1½ cups diced, or ~18 baby carrots)
 - Garlic (1 head)
 
 **Meat / Deli**
@@ -44,12 +44,12 @@
 
 *The soffritto*
 - 1 medium yellow onion, finely diced
-- 1 medium carrot, finely diced
+- 3 medium carrots, finely diced
 - ½ tsp Diamond Crystal kosher salt
 
 *The aromatics*
 - 4 garlic cloves, thinly sliced
-- 2 tsp finely chopped fresh rosemary
+- 2 fresh rosemary sprigs, left whole
 - 2 tbsp (32 g) tomato paste
 
 *The pot*
@@ -70,12 +70,12 @@
 - Chop everything before the burner goes on, and group it by **when it hits the pot**, so each step is one dump.
 - **Bowl 1, the pepperoni:** dice the **5 oz pepperoni stick** into **¼-inch cubes**, about chickpea-sized, so every spoonful gets some. Peel off the casing first if it's thick and papery.
 - **Bowl 2, the soffritto:**
-  - **1 onion**, finely diced
-  - **1 carrot**, finely diced to the same chickpea size
+  - **3 carrots**, cut into 1-inch chunks and pulsed on **Chop** in the mini food processor until they're about chickpea-sized
+  - **1 onion**, quartered and pulsed the same way. Stop while you can still see separate pieces, because past that it turns watery
   - **½ tsp kosher salt** sprinkled on top. That's less than you might expect, because the pepperoni brings plenty of salt
 - **Bowl 3, the aromatics:**
   - **4 garlic cloves**, thinly sliced
-  - **2 tsp chopped rosemary**
+  - **2 rosemary sprigs**, left whole. No chopping, so there are no needles to get stuck in your teeth. They come out of the pot before you eat
   - **2 tbsp tomato paste**, dolloped on top. Everything in this bowl goes into the pot at the same moment
 - **Colander:** drain and rinse both cans of **chickpeas** together.
 - **Next to the stove:** the open **broth carton**, the **Parmesan rind**, the **1 cup water** in your measuring cup, **8 oz ditalini** (half the box, about 1⅓ cups), and a **potato masher** (or a sturdy wooden spoon).
@@ -87,25 +87,25 @@
 - **Leave the pepperoni in the pot.** It softens as it simmers, so it stays a meaty, chewy bite and spices up the broth.
 - ⚠️ **Brick-red edges are good. Black edges are bitter.** If they're darkening fast, move on to the soffritto right away, because the onion's moisture cools the pot.
 
-### 3️⃣ Soften the soffritto · ⏱ 8–10 min
+### 3️⃣ Soften the soffritto · ⏱ 10–12 min
 - Turn up to **5** and add **Bowl 2** to the orange fat. If the pot looks dry after a minute, add another **1 tbsp olive oil**. You want everything glossy, not frying in a dry pot.
-- Stir every minute or so. You want the onion soft, translucent and sweet, and orange from the pepperoni oil, with the carrot tender enough to squish with the spoon. This slow start is where the sweetness of the dish comes from, so give it the full time.
+- Stir every minute or so. You want the onion soft, translucent and sweet, and orange from the pepperoni oil, with the carrots tender enough to squish with the spoon. This slow start is where the sweetness of the dish comes from, so give it the full time.
 - ⚠️ If the onion is browning fast before it softens, drop to **4**. Dark brown onion makes this taste bitter, not sweet.
 
 ### 4️⃣ Bloom the garlic, rosemary & tomato paste · ⏱ 2–3 min
-- Turn down to **4** and add **Bowl 3**. Smear the tomato paste around the bottom of the pot with your spoon so it fries in the oil instead of sitting in a clump.
-- It's ready when the garlic smells sweet and toasty, the rosemary smells piney, and the paste has gone from bright red to a darker rust color and starts sticking to the bottom. Frying the paste cooks out its tinny raw taste and deepens it into something savory.
+- Turn down to **4** and add **Bowl 3**. Lay the rosemary sprigs flat in the oil, and smear the tomato paste around the bottom of the pot with your spoon so it fries in the oil instead of sitting in a clump.
+- It's ready when the garlic smells sweet and toasty, the rosemary sizzles and smells piney, and the paste has gone from bright red to a darker rust color and starts sticking to the bottom. Frying the paste cooks out its tinny raw taste and deepens it into something savory.
 - ⚠️ **Watch the garlic.** Thin slices go from golden to brown and bitter in under a minute. Pale gold is perfect. If you see brown, move straight on to the next step, because the broth stops the cooking.
 
 ### 5️⃣ Simmer the chickpeas · ⏱ 15 min
 - Add the **chickpeas** and stir to coat them in the orange oil.
 - Pour in the **32 oz carton of broth** and the **1 cup water**, and scrape up the rusty layer from the bottom of the pot as the liquid hits it. That's concentrated pepperoni and tomato flavor, so get all of it.
-- Drop in the **Parmesan rind**. Bring it to a boil on **6**, then turn down to **3–4** for a steady, lazy simmer: a few lazy bubbles breaking the surface, not a rolling boil.
+- Drop in the **Parmesan rind**, and leave the **rosemary sprigs** in to keep flavoring the broth. Bring it to a boil on **6**, then turn down to **3–4** for a steady, lazy simmer: a few lazy bubbles breaking the surface, not a rolling boil.
 - Set the lid on slightly ajar and simmer for **15 minutes**, stirring once or twice. Canned chickpeas are already cooked, so this is about making them extra soft so they mash easily, and letting the rind, rosemary and pepperoni flavor the broth.
 - It'll look like a thin orange broth with chickpeas floating in it, and maybe a slick of orange oil on top. That's normal, because the next step is what makes it creamy.
 
 ### 6️⃣ Mash half the chickpeas · ⏱ 2 min
-- Fish out the **Parmesan rind** and set it aside. It'll be soft and gooey, and it's a nice snack for the cook.
+- Fish out the **Parmesan rind** and the **rosemary sprigs**. A few loose needles may have fallen off, and that's fine. The rind will be soft and gooey, and it's a nice snack for the cook.
 - Take the pot off the heat and mash right in the pot with the potato masher, about **10–15 presses** around the pot. You're aiming for roughly **half the chickpeas** broken up and half still whole. The pepperoni cubes are firm enough to come through just fine.
 - The broth will go from thin to cloudy and creamy-orange, and the oil slick mixes into it. The mashed chickpeas become the sauce, which is how this dish gets so creamy without any cream.
 
