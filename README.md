@@ -42,3 +42,9 @@ grocery department, then the method, then tips.
 - [🍞 Maritozzi](desserts/maritozzi.md) — *Roman Sweet Buns Stuffed with Whipped Cream* · makes 6, no mixer, overnight rise
 - [🍋 Lemon Almond Cookies](desserts/lemon-almond-cookies.md) — *Pasticcini alle Mandorle* · makes 20, one bowl, no mixer, easiest first bake
 - [🍋 Lemon Curd Thumbprints](desserts/lemon-curd-thumbprints.md) — *Lemon Almond Cookies with a Microwave Lemon Curd Center* · makes 10, one egg + one lemon covers dough and curd
+
+## 🌿 Infused
+
+- [🥥 AVB Coconut Oil](infused/avb-coconut-oil.md) — *Infused Coconut Oil from Already-Vaped Bud* · no decarb needed, water-simmer method, dosed by weight with a test-dose calibration
+- [☕ Second-Wind Chai](infused/second-wind-chai.md) — *Stovetop Masala Chai* · makes 2, star anise + fennel, dose weighed straight into the mug and frothed in
+- [🍫 Encore Brownies](infused/encore-brownies.md) — *Fudgy Cocoa Brownies* · makes 16, one bowl, microwave-melted, infused + plain oil weighed to your dose
