@@ -1,31 +1,34 @@
 # 🍝 Grown-Up Hamburger Helper
-### Creamy Beef and Pasta
+### One-Pot Cheeseburger Shells
 
-*One Dutch oven plus a pasta pot, ~35 minutes, makes about 4 servings (dinner plus a couple of lunches). Browned beef and onion in a tomato-cream sauce, rotini folded in, a big handful of sharp cheddar melted through at the end, and a hot baguette on the side.*
+*One Dutch oven, ~35 minutes, makes about 4 servings (dinner plus a couple of lunches). This is the boxed cheeseburger macaroni you grew up on, made better: crusty browned beef, a beefy tomato-paste base, and shells that cook right in the sauce so their starch thickens it. Sharp cheddar gives the flavor, and two slices of American keep it glossy and smooth like the box version.*
 
 ## Shopping List
 
 **Produce**
 - Yellow onion (1, you'll use half)
 - Garlic (2 cloves)
+- Green onions or chives (a small bunch, for the top)
 
 **Meat**
 - Ground beef, **1–1.2 lb (450–545 g)**
   - **85/15 is the sweet spot.** 80/20 works, you'll just spoon off more fat. 90/10 browns poorly and leaves the sauce a bit thin on flavor
 
-**Dairy**
-- **Sharp cheddar, a block (8 oz / 225 g).** Buy the block, not the bag: pre-shredded cheese is coated in starch to keep it from clumping, and that starch makes the sauce grainy
-- Half & half (smallest carton, you'll use ½ cup / 120 ml)
+**Dairy / Deli**
+- **Sharp cheddar, a block (6 oz / 170 g).** Buy the block, not the bag: pre-shredded cheese is coated in starch to keep it from clumping, and that starch makes the sauce grainy
+- **American cheese, 2 slices.** Deli counter is best, but Kraft Singles work. This is the secret to the silky texture (see Tips)
+- Half & half (1 pint carton, you'll use 1 cup / 240 ml)
 
 **Bakery**
 - Half-baked ("take & bake") baguette
 
 **Pantry / Center Aisles**
-- Low-sodium chicken stock (smallest carton, you'll use 1 cup / 240 ml)
-- Tomato sauce (one 15–16 oz can)
-- Rotini (8 oz / 225 g, half a 1 lb box)
+- Low-sodium beef broth (one 32 oz carton, you'll use 2 cups / 480 ml)
+- Tomato paste (a tube is easiest, you'll use 2 tbsp)
+- Medium pasta shells (8 oz / 225 g, half a 1 lb box)
+- **Dry mustard powder.** Check the spice aisle if you don't have it. It's a small jar that lasts forever
 
-*You should have at home: olive oil, all-purpose flour, dried oregano, thyme, basil, rosemary and parsley, red pepper flakes (optional), Diamond Crystal kosher salt, black pepper*
+*You should have at home: olive oil, sweet paprika, smoked paprika, onion powder, Worcestershire sauce, Diamond Crystal kosher salt, black pepper*
 
 ---
 
@@ -33,28 +36,31 @@
 
 **Ingredients**
 
-*The pasta*
-- 8 oz (225 g) rotini
-- 1 tbsp kosher salt, for the water
-
-*The sauce*
+*The beef*
 - 1 tbsp olive oil
 - 1–1.2 lb (450–545 g) ground beef
 - ¾ tsp kosher salt, plus more to taste
 - ½ tsp black pepper
 - ½ yellow onion, diced
+
+*The flavor base*
 - 2 cloves garlic, minced
-- 1 tsp dried oregano
-- 1 tsp dried parsley
-- ½ tsp dried thyme
-- ½ tsp dried basil
-- ½ tsp dried rosemary, crushed between your fingers
-- ¼–½ tsp red pepper flakes (optional)
-- 2 tbsp (16 g) flour
-- 1 cup (240 ml) low-sodium chicken stock
-- 1 can (15–16 oz) tomato sauce
-- ½ cup (120 ml) half & half
-- 8 oz (225 g) sharp cheddar, shredded (you'll use 6–8 oz)
+- 2 tbsp (32 g) tomato paste
+- 1 tsp sweet paprika
+- 1 tsp dry mustard powder
+- ½ tsp smoked paprika
+- ½ tsp onion powder
+
+*The pot*
+- 2 cups (480 ml) low-sodium beef broth
+- 1 cup (240 ml) half & half
+- 1 tbsp Worcestershire sauce
+- 8 oz (225 g) medium shells
+
+*To finish*
+- 6 oz (170 g) sharp cheddar, shredded
+- 2 slices American cheese, torn into pieces
+- Sliced green onions or chives
 
 *On the side*
 - Half-baked baguette
@@ -62,46 +68,59 @@
 ---
 
 ### 1️⃣ Prep · ⏱ 10 min
-- Put a big pot of water on to boil with the **1 tbsp kosher salt**, and preheat the oven for the baguette per the bag (usually 400–425°F). Both take a while, so they go first.
+- Preheat the oven for the baguette per the bag (usually 400–425°F).
 - Sort everything by when it hits the pot:
   - **Bowl 1:** the diced **½ onion**
-  - **Bowl 2:** the minced **2 garlic cloves** plus all the dried herbs (**1 tsp oregano, 1 tsp parsley, ½ tsp each thyme, basil and rosemary**) and the **red pepper flakes** if using. They go in together, so they share a bowl
-  - **Bowl 3:** the **8 oz cheddar**, shredded
-- Leave the flour canister, stock, and tomato sauce can by the stove.
+  - **Bowl 2:** the flavor base, all in one bowl since it goes in together:
+    - **2 cloves garlic, minced**
+    - **2 tbsp tomato paste**
+    - **1 tsp sweet paprika**
+    - **1 tsp dry mustard powder**
+    - **½ tsp smoked paprika**
+    - **½ tsp onion powder**
+  - **Bowl 3:** the **6 oz cheddar**, shredded, with the **2 slices American** torn up on top
+- Slice the **green onions** and set them aside for the end.
+- Leave the broth, half & half, Worcestershire, and shells by the stove.
 
 ### 2️⃣ Brown the beef · ⏱ 8 min
 - Heat the **1 tbsp olive oil** in the Dutch oven over medium-high until it shimmers.
 - Add the **1–1.2 lb ground beef** and press it into one big flat layer. Season with the **¾ tsp kosher salt** and **½ tsp black pepper**.
-- **Leave it alone for 4 minutes.** It should sizzle loudly the whole time. You're waiting for a dark brown crust on the bottom, which is where most of the beefy flavor comes from.
+- **Leave it alone for 4 minutes.** It should sizzle loudly the whole time. You're waiting for a dark brown crust on the bottom, and that crust is the difference between "beef" and "*burger*."
 - Flip it in big pieces, then break it into small crumbles with your spoon and cook another 2–3 minutes until no pink is left.
 - ⚠️ **Gray beef = steamed beef.** If it's hissing quietly in a pool of liquid instead of sizzling, the pot wasn't hot enough or the beef got stirred too early. Turn the heat up and let the liquid cook off before you expect color.
-- Tilt the pot and spoon off the fat into a heatproof bowl, leaving about **2 tbsp** behind. The flour needs that fat to make a roux, but more than that makes the sauce greasy.
+- Tilt the pot and spoon off the fat into a heatproof bowl, leaving about **2 tbsp** behind. That's enough to toast the spices, and more than that floats on top of the finished sauce as grease.
 
-### 3️⃣ Onion, garlic & herbs · ⏱ 5 min
-- Turn the heat down to medium and add **Bowl 1 (onion)**. Stir it into the beef and cook about 3–4 minutes until it's soft and translucent. The onion's moisture loosens the browned bits on the bottom of the pot, so scrape as you go.
-- Push the beef to one side and dump **Bowl 2 (garlic + herbs)** into the bare spot. Let it sizzle in the fat for about 1 minute until it smells strongly of garlic and oregano, then stir it all together. Dried herbs bloom in hot fat, which pulls out way more flavor than stirring them into liquid.
-- ⚠️ **Garlic goes from fragrant to bitter fast.** Once it's golden at the edges, move on.
+### 3️⃣ Onion & flavor base · ⏱ 6 min
+- Turn the heat down to medium and add **Bowl 1 (onion)**. Cook about 3–4 minutes until it's soft and translucent. Its moisture loosens the browned bits on the bottom, so scrape as you go.
+- Push the beef to one side and dump **Bowl 2 (garlic, tomato paste and spices)** into the bare spot. Smear the paste around in the fat and let it cook about **1–2 minutes**, until it darkens from bright red to a rusty brick color and smells sweet and toasty. Browning tomato paste takes the tinny edge off and gives it that deep, almost meaty flavor. The spices bloom in the same fat.
+- Stir everything together.
+- ⚠️ **Paprika and garlic scorch fast.** If the bottom goes from brick to dark brown or smells bitter, move straight on to the liquid.
 
-### 4️⃣ Build the sauce · ⏱ 8 min
-- Sprinkle the **2 tbsp (16 g) flour** over the beef and stir for 1 minute. It will look pasty and a little dry, with no white streaks left, and smell faintly toasty. That cooks out the raw flour taste.
-- Pour in the **1 cup (240 ml) chicken stock** while stirring. For a few seconds it'll look thin and cloudy; that's normal, it thickens as it heats.
-- Add the whole **15–16 oz can of tomato sauce** and bring it to a boil, then drop to a steady simmer: lazy bubbles across the whole surface, not a rolling boil.
-- **Now drop the pasta.** Cook the **8 oz rotini** in the boiling water **2 minutes less than the box says**, since it finishes in the sauce. Put the **baguette** in the oven at the same time.
-- While it all goes, measure the **½ cup (120 ml) half & half** into your measuring cup and let it sit out so it isn't fridge-cold.
-- Simmer the sauce **6–8 minutes**, stirring now and then. It's ready when it's turned from bright red to a deeper brick color and a spoon dragged across the bottom leaves a trail that slowly fills back in.
+### 4️⃣ Cook the shells in the pot · ⏱ 10–12 min
+- Pour in the **2 cups (480 ml) beef broth** and scrape the bottom hard. Everything stuck there dissolves into the sauce.
+- Measure the **1 cup (240 ml) half & half** in the same cup and add it, along with the **1 tbsp Worcestershire**.
+- Bring it to a boil, then stir in the **8 oz shells**. Make sure they're all pushed under the liquid.
+- Drop to medium-low for a steady simmer, with bubbles all over the surface but not a rolling boil. Cover with the lid cracked.
+- **Put the baguette in the oven now.**
+- **Stir every 2 minutes**, scraping the bottom. Shells like to nest together and stick to the pot, and the dairy can catch and scorch if it sits.
+- Start tasting a shell at **10 minutes**. They're done when they're tender with just a little chew, and the liquid has cooked down into a thick, creamy sauce that clings to the shells. It should look a little looser than you want, because the cheese tightens it.
+- ⚠️ **Running dry before the shells are done?** Add broth or water ¼ cup at a time. Shell sizes vary, and some drink more than others.
 
-### 5️⃣ Finish · ⏱ 3 min
-- Drain the pasta and add it to the sauce, along with the **½ cup half & half**. Stir and let it heat through for about 1 minute at a gentle simmer.
-- **Turn off the heat**, then stir in **Bowl 3 (cheddar)** a handful at a time, letting each melt before adding the next. Use **6 oz** for creamy, all **8 oz** for extra cheesy.
-- ⚠️ **Never boil after the cheese goes in.** Cheddar breaks over high heat: the fat separates into an oily sheen and the rest goes grainy. Off the heat, the pot is plenty hot to melt it.
-- Taste and adjust with salt and pepper. Pull the baguette and serve.
+### 5️⃣ Cheese it · ⏱ 2 min
+- **Turn off the heat** and wait about 30 seconds for the bubbling to stop.
+- Stir in **Bowl 3 (cheddar + American)** a handful at a time, letting each melt before adding the next. The sauce turns orange, glossy and smooth.
+- ⚠️ **Never boil after the cheese goes in.** Cheddar breaks over high heat: the fat separates into an oily sheen and the rest goes grainy. The pot is plenty hot to melt it.
+- Taste and add salt and pepper as needed. Let it sit uncovered for 2–3 minutes to thicken a bit more.
+- Top with the **green onions** and serve with the baguette.
 
 ---
 
 ## Tips & Notes
 - **What ruins this: a broken, greasy sauce.** It comes from too much beef fat left in the pot, or cheese hitting a boiling sauce. Drain down to 2 tbsp and melt the cheese off the heat.
-- **1 cup of stock is enough.** The original called for more and the sauce came out too watery (though still yummy). The original cooks the pasta *in* the sauce, which soaks up the extra liquid. Cooking it separately means less liquid.
-- **Leftovers thicken overnight** as the pasta drinks the sauce. Reheat with a splash of stock or milk.
-- **Shells work too.** The original used them, and the cups catch sauce.
+- **Why American cheese:** it's made with emulsifying salts (sodium citrate and friends) that keep cheese proteins from clumping. Two slices are enough to keep the whole pot smooth, and the cheddar does the actual tasting. It's the same trick fancy mac and cheese recipes use with lab-grade sodium citrate.
+- **Why mustard powder:** you won't taste mustard. It sharpens cheese the way salt sharpens everything else, which is why it's in nearly every classic mac and cheese.
+- **Why cook the shells in the sauce:** the pasta's starch goes into the sauce and thickens it, so no flour is needed. That's how the box version works too, and why the original recipe needed so much more liquid than you'd expect.
+- **Leftovers thicken a lot overnight** as the shells keep drinking the sauce. Reheat with a splash of broth or milk.
+- **Want more heat?** ¼ tsp cayenne in Bowl 2.
 - **The name:** Hamburger Helper launched in 1971 during a beef price spike. The idea was to stretch a pound of ground beef into a family dinner, and the mascot is a four-fingered white glove named Lefty.
-- Source: [Damn Delicious](https://damndelicious.net/2018/09/16/creamy-beef-and-shells/), originally made with shells
+- Adapted from [Damn Delicious](https://damndelicious.net/2018/09/16/creamy-beef-and-shells/)
