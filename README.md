@@ -35,6 +35,7 @@ grocery department, then the method, then tips.
 - [🔥 Steak au Poivre](steak-au-poivre.md) — *Peppercorn-Crusted Steak with Brandy Cream Sauce* · serves 1, Dutch oven, flambé, Yukon mash + steamed green beans
 - [🫘 Venerdì Ceci](venerdi-ceci.md) — *Roman Pasta e Ceci with Pepperoni* · cheap (~$4.50/bowl), one Dutch oven, a whole diced pepperoni stick + half-mashed chickpeas, rosemary + Parm rind, makes 4
 - [🌶️ Finta Rigatoni](finta-rigatoni.md) — *Creamy Spicy "Sausage" Rigatoni* · ground beef kneaded with fennel + chili like hot sausage, rigatoni cooked in a tomato-cream sauce, fontina + Parm, makes 4
+- [🥖 Bánh Mì](banh-mi.md) — *Lemongrass Grilled Pork Bánh Mì* · American shop-style thịt nướng, broiled shoulder, quick đồ chua pickles, butter + Maggi, makes 4
 
 ## Desserts
 
