@@ -67,17 +67,17 @@
 ### 3️⃣ Make the sauce · ⏱ 5–6 min
 - Turn the dial to **4**. Add the **1 tbsp butter** and **garlic**, and stir for **30–60 sec**, until it's fragrant and just barely golden.
 - Scoop **½ cup of the cloudy potato water** into your measuring cup and pour it in. The starch helps the Parm melt smoothly. Scrape up the browned bits and let it bubble down by half, about **2 min**.
-- Pour in the **½ cup cream** and simmer **2–3 min**, until it lightly coats a spoon. Turn the burner **off**.
+- Pour in the **½ cup cream** and simmer **2 min**, until it lightly coats a spoon.
 
-### 4️⃣ Mash and veg · ⏱ 5 min
+### 4️⃣ Simmer the chicken and make the mash · ⏱ 5 min
+- Return the **cutlets** and their juices to the skillet, spoon sauce over them, and drop the dial to **3** for a gentle simmer. They'll cook through while you mash.
 - Drain the potatoes and let them steam dry in the pot for 1 min.
 - Microwave the **~2 cups veg** with **1 tbsp water**, covered, **3–4 min**. Drain, then toss with **1 tbsp butter** and a pinch of salt.
 - Smash the potatoes with the **2 tbsp butter**, then stir in the **¼ cup cream** (warmed 20 sec in the microwave), **2 tbsp Parm**, **¼ tsp salt** and pepper.
 - ⚠️ Leave it lumpy. Overworked red potatoes turn gluey.
+- 🌡️ Check the chicken while you're at it, and pull at **160°F**. If the sauce gets too thick, add a splash of water.
 
-### 5️⃣ Finish the chicken · ⏱ 3 min
-- Put the skillet back on **4**, return the **cutlets** with their juices, and simmer **2–3 min**.
-- 🌡️ Pull at **160°F**.
+### 5️⃣ Finish with Parm · ⏱ 1 min
 - Burner **off**, then stir in the **⅓ cup Parm** a handful at a time, and add lots of pepper. Taste before salting, since it's usually salty enough already.
 - ⚠️ Parm stirred into a bubbling sauce goes stringy and greasy, so always add it off the heat.
 - Serve with the mash and veg, and spoon plenty of sauce over everything.
