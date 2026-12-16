@@ -75,12 +75,13 @@
 
 ### 1️⃣ Make the panade in the food processor · ⏱ 5 min
 - Pulse the **½ small onion** (in chunks) and the **1 garlic clove** on **Chop**, scraping down once, until it's a wet pulp. Pulp melts into the meat, so there are no crunchy bits of onion.
-- Set the processor bowl on the scale and weigh right in on top of the onion:
-  - **30 g (½ cup) panko**
+- Set the processor bowl on the scale and weigh the liquids right in on top of the onion:
   - **60 g (¼ cup) half-and-half**
   - **1 egg**
   - **½ tsp black pepper**
-- Pulse a few times to combine, then leave it to soak while you do the meat. Soaked crumbs hold onto moisture while the meat cooks, which is what keeps the meatballs tender instead of dense.
+- Pulse until it's smooth and frothy, with no streaks of yolk. Liquids first means the egg blends in fully before the crumbs thicken everything.
+- Weigh in the **30 g (½ cup) panko** and pulse a few times to combine. Leave it to soak while you knead the meat. Soaked crumbs hold onto moisture while the meat cooks, which is what keeps the meatballs tender instead of dense.
+- Right before it goes into the meat, pulse it **2–3 more times**. It should be a smooth, loose paste like thick pancake batter, with no dry crumbs. A smooth panade smears right into the meat, but a lumpy one stays in chunks.
 - ⚠️ **Keep the liquid at 60 g.** The onion pulp adds a lot of moisture too. Any more and you get a sticky mix and meatballs that fall apart in the pan.
 
 ### 2️⃣ Knead the meat until tacky · ⏱ 3 min
@@ -90,7 +91,7 @@
 - **This is what makes them springy.** Salt plus kneading draws out the meat proteins, which bind everything into the tight, almost sausage-like bite IKEA meatballs have. It's the opposite of Italian meatballs, where you mix gently to keep them loose.
 
 ### 3️⃣ Mix it all together · ⏱ 3 min
-- Scrape the panade into the meat bowl and mix until evenly combined, with no streaks of panade.
+- Scrape the panade over the meat and spread it out across the top. Then squish and fold until it disappears and there are no streaks left. Spreading it first means it smears into the tacky meat right away instead of getting pushed around in one big blob.
 - **Check the texture:** soft and a bit tacky, but a rolled test ball should hold its shape. If it slumps, see Tips.
 - **Check the salt:** microwave a **½ tsp blob** of the mix on a plate for 15–20 seconds and taste it. Bland? Work in another pinch of salt now. Once they're rolled, this is your last chance.
 

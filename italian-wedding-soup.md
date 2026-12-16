@@ -45,7 +45,7 @@
 - 1 lb ground chicken
 - 1 tbsp olive oil
 - ½ cup breadcrumbs
-- Milk, enough to make a loose paste (roughly ⅔ cup, depending on the crumbs)
+- ½–⅔ cup (120–160 g) milk
 - ½ cup grated parmesan
 - 1 egg
 - 2 cloves garlic, minced
@@ -68,24 +68,24 @@
 
 ---
 
-### 1️⃣ Soak the breadcrumbs · ⏱ 10 min
-- Put the **½ cup breadcrumbs** in the big mixing bowl and pour in milk while stirring, until every crumb is soaked and it's a loose, spreadable paste like wet oatmeal. This is a *panade*, and it's the whole difference between tender meatballs and little rubber pellets: the starch traps moisture that would otherwise squeeze out as the meat cooks.
-- Let it sit the full 10 minutes, then check again. The crumbs keep drinking as they soak, so a paste that looked right at first often stiffens up. If it holds its shape or looks crumbly, stir in more milk a splash at a time until it slumps.
-- ⚠️ **An under-hydrated panade is the quiet failure.** Dry crumbs can't hold water they never absorbed, so the meatballs come out dense. Stop adding milk as soon as it slumps, though. Ground chicken is already wet and soft, and extra milk makes the mix harder to shape.
-- While it soaks, pulse **5 garlic cloves** in the mini food processor on **Chop**, scraping down once, until minced. Scoop a little over half (**3 cloves' worth**) into a small bowl for the soup. Add parsley leaves (enough for **2 tbsp chopped**) to what's left and pulse a few more times for the meatballs.
-
-### 2️⃣ Mix the meatballs, then chop while they chill · ⏱ 5 min + ~30 min chill
-- Add everything to the panade:
-  - **1 lb ground chicken**
+### 1️⃣ Make the panade · ⏱ 15 min
+- Pulse **5 garlic cloves** in the mini food processor on **Chop**, scraping down once, until minced. Scoop a little over half (**3 cloves' worth**) into a small bowl for the soup. Add parsley leaves (enough for **2 tbsp chopped**) to what's left and pulse a few more times for the meatballs.
+- In the big mixing bowl, whisk everything except the chicken and breadcrumbs until smooth:
+  - **1 egg**
+  - **½ cup (120 g) milk**
   - **1 tbsp olive oil**
   - **½ cup parmesan**
-  - **1 egg**
-  - **2 cloves minced garlic + 2 tbsp parsley** (the mix from step 1)
+  - **The garlic-parsley mix**
   - **2½ tsp Diamond Crystal kosher salt**
   - A few grinds of black pepper
 - The olive oil stands in for the fat that chicken doesn't have. Lean meat dries out fast, and this keeps the meatballs tender.
-- Mix with your hands only until it comes together. Overworking compacts the protein and toughens the meatballs.
 - ⚠️ **Don't skimp on the salt.** The broth gets seasoned at the end, but the meatballs are seasoned once and never again. Under-salted meatballs in a well-seasoned broth taste bland, and there's no fixing it later. Poaching makes it worse: some salt leaches out into the broth, and there's no browned crust to carry flavor, so these need more than a baked meatball would.
+- Stir in the **½ cup breadcrumbs** and let it soak **10 minutes**. This is a *panade*, and it's the whole difference between tender meatballs and little rubber pellets: the starch traps moisture that would otherwise squeeze out as the meat cooks.
+- After 10 minutes, mash it with a fork into a smooth, loose paste, like thick pancake batter. It should slump right away when you push it. If it holds its shape or has dry clumps, mash in more milk a splash at a time, up to **⅔ cup** total. Half-and-half is thicker and soaks in more slowly, so it usually needs that extra splash.
+- ⚠️ **A stiff panade turns into chunks.** A thick paste doesn't spread through the meat. It gets pushed around in lumps, leaving pockets of mush and dense meatballs. A loose slurry coats every bit of meat instead. Stop adding milk once it slumps, though. Ground chicken is already wet and soft, and extra milk makes the mix harder to scoop.
+
+### 2️⃣ Mix the meatballs, then chop while they chill · ⏱ 5 min + ~30 min chill
+- Crumble the **1 lb ground chicken** over the panade in small pinches, then mix with your hands just until you can't see any streaks of panade. Small pieces mix in fast. Overworking compacts the protein and toughens the meatballs.
 - Cover the bowl and put it in the fridge while you chop and do all of step 3, **about 30 minutes**. These get scooped raw straight into hot broth, so the mix needs to be properly cold. Cold mix holds its shape when it hits the pot. Soft, room-temperature chicken slumps and smears.
 - While it chills, cut the **1 onion** into 1-inch chunks and pulse it on **Chop** until finely chopped. Stop while you can still see separate little pieces. It gets its own bowl, because it goes in the pot first.
 - Chop the **1 lb carrots** and the **whole celery heart** by hand into a small dice, about ¼ inch. They can share a bowl. It's a lot of chopping, and it may run past the 30 minutes. That's fine, since a longer chill only helps the meatballs.
@@ -151,7 +151,7 @@
 ---
 
 ## Tips & Notes
-- **What ruins this: bland, dense, or broken meatballs.** All three get decided before anything hits the heat. Salt them properly (2½ tsp Diamond Crystal per lb), give the panade its full soak, and get the mix properly cold before it meets the broth.
+- **What ruins this: bland, dense, or broken meatballs.** All three get decided before anything hits the heat. Salt them properly (2½ tsp Diamond Crystal per lb), keep the panade loose and smooth, and get the mix properly cold before it meets the broth.
 - **Why raw, straight into the pot:** it's the old-school nonna way. No oven, no tray, and poaching makes a softer, more tender meatball than baking. Everything the meatballs give off stays in the soup, which is what gives this broth its body. Baking adds a little browned flavor, but the pancetta covers that side.
 - **Shredded parm instead of grated?** Fine. Pack the measuring cup a little extra (shreds are fluffier) and rough-chop them so they spread through the meat instead of forming cheesy pockets.
 - **Half-and-half swaps 1:1 for the milk.** Heavy cream works too, but it's thick and soaks in slowly. Thin it with a tablespoon of water and give it a few extra minutes.
