@@ -1,7 +1,7 @@
 # 🍝 Pallottine
 ### Mini Beef Meatballs in Red Sauce with Mezze Rigatoni
 
-*One sheet pan, one Dutch oven and a pasta pot, ~1¼ hours, makes about 4 servings. About 70 grape-sized all-beef meatballs portioned with the #100 scoop and browned on a sheet pan, then simmered in a garlicky red sauce. A tube pasta catches a meatball in nearly every forkful. Heat is given as numbers on the stove dial.*
+*One sheet pan, one Dutch oven and a pasta pot, ~1¼ hours, makes about 4 servings. About 50 bite-sized all-beef meatballs portioned with a heaped #100 scoop and browned on a sheet pan, then simmered in a garlicky red sauce. A tube pasta catches a meatball in nearly every forkful. Heat is given as numbers on the stove dial.*
 
 ## Shopping List
 
@@ -9,7 +9,7 @@
 - Yellow onion (1, you'll use half)
 - Garlic (1 head, 6 cloves total)
 - Fresh basil (a small clamshell or bunch)
-- Flat-leaf parsley (a small bunch, for 2 tbsp chopped)
+- **Curly parsley** (a small bunch, for 2 tbsp chopped). It stays fresh and bouncy in the meatballs, where flat-leaf melts away
 
 **Meat**
 - **Ground beef, 1 lb (450 g), 80/20.** 85/15 works too. Skip anything leaner, because lean beef bakes up dry and crumbly
@@ -17,7 +17,7 @@
 **Dairy**
 - **Parmesan wedge (2 oz / 60 g):** half for the meatballs, half for the table. Grate it yourself, since the canister kind makes pasty meatballs
 - Eggs (1)
-- Milk (⅓–½ cup / 80–120 g, any kind)
+- Milk or half-and-half (½–⅔ cup / 120–160 g)
 - Butter (1 tbsp / 14 g)
 
 **Pantry / Center Aisles**
@@ -37,12 +37,12 @@
 
 *Meatballs*
 - ½ cup (~55 g) plain dry breadcrumbs
-- ⅓–½ cup (80–120 g) milk
+- ½–⅔ cup (120–160 g) milk or half-and-half
 - 1 lb (450 g) 80/20 ground beef
 - 1 egg
 - ½ cup (~30 g) finely grated Parmesan
 - 2 garlic cloves, minced
-- 2 tbsp chopped parsley
+- 2 tbsp chopped curly parsley
 - 2½ tsp (7.5 g) Diamond Crystal kosher salt
 - ½ tsp dried oregano
 - ½ tsp black pepper
@@ -70,18 +70,19 @@
 
 ### 1️⃣ Mix the meatballs and chill · ⏱ 10 min + ~15 min chill
 - Heat the oven to **425°F** with a rack in the upper-middle. Line a sheet pan with foil and rub **1 tbsp olive oil** over it.
-- In a big bowl, stir **⅓ cup milk** into the **½ cup breadcrumbs** and let it sit **5 minutes**. This is the panade. The soaked crumbs trap moisture that would otherwise squeeze out as the beef cooks, which keeps the meatballs tender. All-beef meatballs are firmer than chicken or pork, so the panade matters even more here.
-- After 5 minutes it should look like wet oatmeal and slump when you push it. If it holds its shape or looks crumbly, stir in more milk a splash at a time, up to **½ cup** total.
-- Add everything to the panade:
-  - **1 lb ground beef**
+- In a big bowl, whisk everything except the beef and breadcrumbs together until smooth:
   - **1 egg**
+  - **½ cup (120 g) milk or half-and-half**
   - **½ cup Parmesan**
   - **2 cloves minced garlic**
-  - **2 tbsp chopped parsley**
+  - **2 tbsp chopped curly parsley**
   - **2½ tsp (7.5 g) kosher salt**
   - **½ tsp oregano**
   - **½ tsp black pepper**
-- Mix with your hands just until there are no streaks of panade, about 30 seconds of squishing. Overworking packs the proteins together and makes them bouncy and tough.
+- Stir in the **½ cup breadcrumbs** and let it soak **10 minutes**. This is the panade. The soaked crumbs trap moisture that would otherwise squeeze out as the beef cooks, which keeps the meatballs tender. All-beef meatballs are firmer than chicken or pork, so the panade matters even more here.
+- After 10 minutes, mash it with a fork into a smooth, loose paste, like thick pancake batter. It should slump right away when you push it. If it holds its shape or has dry clumps, mash in more milk a splash at a time, up to **⅔ cup** total. Half-and-half is thicker and soaks in more slowly, so it usually needs that extra splash.
+- ⚠️ **A stiff panade turns into chunks.** A thick paste doesn't spread through the meat. It gets pushed around in lumps and leaves little pockets of mush between dry, dense beef. A loose slurry coats every bit of beef instead. That's why the egg and seasonings go into the liquid first: they thin the panade, and everything ends up evenly spread.
+- Crumble the **1 lb ground beef** over the panade in small pinches, then mix with your hands just until you can't see any streaks of panade, about 30 seconds of squishing. Small pieces mix in fast. Overworking packs the proteins together and makes the meatballs bouncy and tough.
 - ⚠️ **Don't skimp on the salt.** It looks like a lot, but the meatballs are seasoned once and never again. A bland meatball in a well-seasoned sauce can't be fixed later.
 - Cover the bowl and put it in the fridge while you start the sauce. Cold mix scoops into neat, round balls, and warm mix smears.
 
@@ -99,13 +100,13 @@
 
 ### 3️⃣ Scoop the meatballs · ⏱ 10–15 min
 - Set the **bowl of ice water** next to the sheet pan. Dunk the **#100 scoop** every few balls. A wet scoop releases cleanly, but a dry one gums up within three or four meatballs.
-- Scoop **level, never heaped**. Scrape the scoop flat against the side of the bowl and pop each one onto the pan about **½ inch apart**. You'll get about **70**, each roughly 10 g and the size of a grape. They all fit on one sheet pan.
+- Scoop **generously heaped** and pop each one onto the pan about **½ inch apart**. You'll get about **50**, each roughly 14 g and a little bigger than a grape. They fit on one sheet pan with room to breathe.
 - Roll any ragged ones between your palms for a second if you'd like them rounder. Wet hands keep them from sticking.
 - ⚠️ **Keep the spacing.** Meatballs that touch steam each other and come out gray instead of browned.
 - Give the sauce a stir while you're up.
 
-### 4️⃣ Bake the meatballs · ⏱ 10–12 min
-- Bake on the upper-middle rack for **10–12 minutes**. They're done when the bottoms are deep brown, the tops have browned spots, and they're sizzling in their own fat. They don't need to be cooked all the way through, since they finish in the sauce.
+### 4️⃣ Bake the meatballs · ⏱ 12–14 min
+- Bake on the upper-middle rack for **12–14 minutes**. They're done when the bottoms are deep brown, the tops have browned spots, and they're sizzling in their own fat. They don't need to be cooked all the way through, since they finish in the sauce.
 - **While they bake,** fill the pasta pot with about **4 quarts water**, add the **1 tbsp (9 g) kosher salt**, and set it on high to boil.
 - ⚠️ **Leave the fat on the pan.** Lift the meatballs off with a spatula or tongs and leave the grease behind. It would just float on top of the sauce as an orange slick.
 
@@ -123,7 +124,7 @@
 ---
 
 ## Tips & Notes
-- **What ruins this: dense, rubbery meatballs.** It all comes down to the mixing bowl. Give the panade its full soak, use 80/20 beef, and stop mixing as soon as it comes together.
+- **What ruins this: dense, rubbery meatballs.** It all comes down to the mixing bowl. Keep the panade loose and smooth, use 80/20 beef, and stop mixing as soon as it comes together.
 - **What else ruins it: a sharp, raw-tasting sauce.** Fry the tomato paste until it darkens, and give the sauce its full simmer. Thirty minutes is what turns canned tomato into *sugo*.
 - **Want them anise-y?** Add **½ tsp lightly crushed fennel seed** to the meatball mix. It pushes them toward Italian sausage, like Finta Rigatoni does, and goes great with the basil.
 - **Want more browning?** Switch to the broiler for the last **1–2 minutes** of the bake and watch closely.

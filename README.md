@@ -37,7 +37,7 @@ grocery department, then the method, then tips.
 - [🌶️ Finta Rigatoni](finta-rigatoni.md) — *Creamy Spicy "Sausage" Rigatoni* · ground beef kneaded with fennel + chili like hot sausage, rigatoni cooked in a tomato-cream sauce, fontina + Parm, makes 4
 - [🥖 Bánh Mì](banh-mi.md) — *Lemongrass Grilled Pork Bánh Mì* · American shop-style thịt nướng, broiled shoulder, quick đồ chua pickles, butter + Maggi, makes 4
 - [🧄 Garlic Parm Cutlets](garlic-parm-cutlets.md) — *Chicken Cutlets in Garlic-Parmesan Cream* · one skillet, potato-water pan sauce, skin-on red potato smash, buttered frozen veg, serves 2
-- [🍝 Pallottine](pallottine.md) — *Mini Beef Meatballs in Red Sauce with Mezze Rigatoni* · ~70 meatballs from the #100 scoop, sheet-pan browned, simmered in a garlicky red sauce, makes 4
+- [🍝 Pallottine](pallottine.md) — *Mini Beef Meatballs in Red Sauce with Mezze Rigatoni* · ~50 meatballs from a heaped #100 scoop, sheet-pan browned, simmered in a garlicky red sauce, makes 4
 
 ## Desserts
 
