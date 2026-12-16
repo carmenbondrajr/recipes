@@ -12,7 +12,7 @@
 - **Greens: 1 small head escarole, or one 5 oz bag baby spinach**
   - Escarole is mildly bitter and holds its shape. Spinach is mild and melts into the broth
   - Can't decide? Grab both and do half and half
-- Fresh parsley (1 small bunch)
+- **Curly parsley** (1 small bunch). It holds its shape in the meatballs, giving little fresh green bits, where flat-leaf melts away
 
 **Meat**
 - **1 lb ground chicken.** Makes a light meatball that lets the broth lead
@@ -49,7 +49,7 @@
 - ½ cup grated parmesan
 - 1 egg
 - 2 cloves garlic, minced
-- 2 tbsp chopped parsley
+- 2 tbsp chopped curly parsley
 - 2½ tsp Diamond Crystal kosher salt
 - Black pepper
 
@@ -69,13 +69,15 @@
 ---
 
 ### 1️⃣ Make the panade · ⏱ 15 min
-- Pulse **5 garlic cloves** in the mini food processor on **Chop**, scraping down once, until minced. Scoop a little over half (**3 cloves' worth**) into a small bowl for the soup. Add parsley leaves (enough for **2 tbsp chopped**) to what's left and pulse a few more times for the meatballs.
+- Pulse **5 garlic cloves** in the mini food processor on **Chop**, scraping down once, until minced. Scoop a little over half (**3 cloves' worth**) into a small bowl for the soup, and leave the rest for the meatballs.
+- Chop the **curly parsley** by hand until you have **2 tbsp**. A knife keeps the bits distinct, but the processor would turn them into green mush.
 - In the big mixing bowl, whisk everything except the chicken and breadcrumbs until smooth:
   - **1 egg**
   - **½ cup (120 g) milk**
   - **1 tbsp olive oil**
   - **½ cup parmesan**
-  - **The garlic-parsley mix**
+  - **The leftover minced garlic (2 cloves' worth)**
+  - **2 tbsp chopped curly parsley**
   - **2½ tsp Diamond Crystal kosher salt**
   - A few grinds of black pepper
 - The olive oil stands in for the fat that chicken doesn't have. Lean meat dries out fast, and this keeps the meatballs tender.
