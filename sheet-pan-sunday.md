@@ -76,72 +76,79 @@
 
 ---
 
-### 1️⃣ Heat the oven and pans · ⏱ ~20 min, while you prep
-- Put **both empty sheet pans** in the oven, side by side on the middle rack, and set it to **450°F**.
-- Pans that heat up with the oven sear whatever lands on them, like a skillet. That's what gets the bottoms of the cutlets crisp and the veggies charred instead of steamed.
-- ⚠️ **Give it the full 20 minutes, even after it beeps.** Ovens beep when the air is hot, not when the walls and pans are, and an oven that runs cold needs that extra time even more.
+### 1️⃣ Heat the oven and pans · ⏱ 20 min, while you prep
+- Put **both empty sheet pans** on the middle rack and set the oven to **450°F**. Hot pans sear like a skillet, so the cutlet bottoms crisp and the veggies char instead of steaming.
+- ⚠️ **Give it the full 20 minutes, even after it beeps.** The beep means the air is hot, not the pans, and your oven runs cold.
 
 ### 2️⃣ Prep · ⏱ 15 min
-Sort everything into bowls by which pan it goes on, so loading the hot pans is fast:
-- **Bowl 1, the veggies.** Cut them all to finish together with the chicken, then toss:
-  - **1 pint cherry tomatoes**, left whole so they burst in the oven
-  - **1 zucchini**, halved lengthwise and cut into **¾-inch half-moons**. Thinner pieces go mushy before the tomatoes are done
-  - **1 bell pepper**, cut into **1-inch squares**
-  - **6 shallots**, peeled and halved lengthwise through the root so the layers hold together. Quarter any big ones. Roasted, they go soft and jammy and lose the sharp raw-onion bite completely
-  - **5 garlic cloves**, peeled and smashed with the flat of your knife so they crack open but stay in one piece. Whole cloves roast soft, sweet and jammy at 450°F, where minced garlic would scorch
-  - **2 tbsp olive oil**, **½ tsp salt**, **½ tsp Italian seasoning**, and pepper. Toss until everything's glossy, and tuck the garlic between the veggies when you spread them out so it's not sitting bare on the hot pan.
-- **Bowl 2, the crumbs.** Rub these together with your fingers until it looks like damp sand:
-  - **¾ cup panko**
-  - **½ cup Parmesan (~40 g)**. Grating your own? Tare the bowl on the scale and grate straight into it. Fresh-grated cheese is fluffy, so a cup measure can hold almost twice as much depending on how you pack it, but weight stays the same
+Sort everything by where it lands:
+- **Bowl 1, veggies.** Toss until glossy:
+  - **1 pint cherry tomatoes**, whole
+  - **1 zucchini**, halved lengthwise, cut in **¾-inch half-moons** (thinner goes mushy)
+  - **1 bell pepper**, in **1-inch squares**
+  - **6 shallots**, peeled and halved through the root (quarter big ones)
+  - **5 garlic cloves**, smashed but whole. Whole cloves roast jammy where minced would scorch
   - **2 tbsp olive oil**
-  - **1 tsp garlic powder**, **1 tsp Italian seasoning**, **½ tsp paprika**
+  - **½ tsp salt**
+  - **½ tsp Italian seasoning**
+  - Pepper
+- **Bowl 2, crumbs.** Rub together with your fingers until it looks like damp sand:
+  - **¾ cup panko**
+  - **½ cup Parmesan (~40 g)**. Weigh it if you're grating fresh, since fluffy cheese measures unevenly
+  - **2 tbsp olive oil**. This is what toasts the panko, because dry crumbs stay pale
+  - **1 tsp garlic powder**
+  - **1 tsp Italian seasoning**
+  - **½ tsp paprika**
   - **Zest of the lemon**
-  - The oil is what toasts the panko. Dry crumbs stay pale and sandy in the oven no matter how long they go.
-- **Bowl 3, the glue.** Stir together **2 tbsp sour cream**, **1 tsp Dijon**, and **1 clove garlic**, grated on a microplane or minced fine. Chunks would make lumps under the crust.
-- **For the orzo:** measure out the **1½ cups orzo** and **3 cups broth** and set them by the stove, with the Dutch oven ready on a burner. Once the pans are in, things move fast.
-- **The chicken, last,** so raw chicken never touches the veggie board:
-  - Lay each breast flat, hold it down with your palm, and slice it **horizontally** into **2 thin cutlets**, about **½ inch** thick. If the thick end is still chunky, press it down with the heel of your hand.
-  - Pat them dry and season **both sides** with **1 tsp salt** and pepper.
-  - Even thickness matters more than anything else here. A cutlet that's thick at one end and thin at the other is dry at one end and raw at the other.
+- **Bowl 3, glue.** Stir together:
+  - **2 tbsp sour cream**
+  - **1 tsp Dijon**
+  - **1 clove garlic**, microplaned
+- **By the stove:** the Dutch oven, **1½ cups orzo**, **3 cups broth**, and the rest of the carton.
+- **Chicken, last** (so raw chicken never touches the veggie board):
+  - Slice each breast **horizontally** into **2 cutlets, ½ inch thick**. Press the thick end flat with your palm.
+  - Pat dry and season both sides with **1 tsp salt** and pepper.
+  - Even thickness is everything. Uneven cutlets come out dry at one end and raw at the other.
 
 ### 3️⃣ Crust the cutlets · ⏱ 5 min
-- Lay the cutlets on the cutting board. Spread the **sour cream glue** in a thin layer over the **tops only**, just enough to look shiny. **2 tbsp** across four cutlets is a scant ½ tbsp each, thinner than you'd guess.
-- Pile the **crumbs** on top and press them down firmly with your palm so they stick.
-- The sour cream holds the crust on and keeps the breast meat juicy. It also adds a little tang that goes with the lemon and parm.
-- ⚠️ **Thin layer only.** Sour cream is wetter than most crumb glues. Too much of it steams the panko from underneath and leaves the crust soft.
-- The crust only goes on top, so you never flip the cutlets and knock it off. The bottoms sear on the hot pan instead.
+- Spread the **glue** thinly on the **tops only**, just enough to look shiny (about ½ tbsp per cutlet).
+- Pile on the **crumbs** and press firmly.
+- ⚠️ **Thin glue only.** Too much sour cream steams the panko from underneath and the crust goes soft.
+- Crust stays on top and you never flip them, because the hot pan crisps the bottoms.
 
 ### 4️⃣ Load the hot pans · ⏱ 3 min
-- With oven mitts, pull **both pans** out onto the stovetop and shut the oven door so it keeps its heat.
-- **Pan 1:** drizzle **1 tbsp olive oil** and tilt to spread it. Lay the **cutlets** on crust-side up, spaced out across the whole pan. Room around each one lets hot air hit every edge, which matters in an oven that runs cold.
-- **Pan 2:** dump the **veggie bowl** on and spread it out in one layer.
-- Slide both pans back in, side by side, and set a timer for **8 minutes**.
-- ⚠️ **One layer, nothing piled up.** Crowded veggies trap their own steam and come out soft and pale instead of charred. With 6 shallots the pan is full, so if it won't all fit flat, tuck the extra shallot halves into the gaps on the chicken pan.
-- ⚠️ **Set hot pans on the stovetop, not the counter.** A 450°F pan can scorch a countertop.
+- Pull **both pans** onto the stovetop and shut the oven door.
+- ⚠️ **Stovetop, not counter.** A 450°F pan can scorch the counter.
+- **Pan 1:** **1 tbsp olive oil**, tilted to coat. Cutlets crust-side up, spread out with space around each.
+- **Pan 2:** veggies in **one flat layer**. Extra shallots go in the gaps on the chicken pan.
+- ⚠️ **No piling.** Crowded veggies steam pale instead of charring.
+- Both pans back in. **Set a timer for 8 minutes.**
 
-### 5️⃣ Roast the pans, toast the orzo · ⏱ ~25 min
-- At **8 minutes**, give the veggies a quick shake and rotate both pans: swap left and right, and turn each one 180°. Every oven has hot spots, and this evens them out.
-- Right after that, set the Dutch oven on **5** with **1 tbsp olive oil** and the **1½ cups orzo**. Stir often for **3–4 minutes**, until most of the grains are golden and it smells nutty, like toast.
-- Toasting browns the outside of the pasta, which gives it a deep, nutty flavor that boiled orzo doesn't have. It also helps the grains hold their shape instead of going mushy.
-- ⚠️ **Keep it moving.** Small pasta goes from golden to burnt in under a minute. If it's browning unevenly, turn the dial down a notch.
-- Pour in the **3 cups broth** and **½ tsp salt**. Stand back, because it'll sputter. Bring it to a boil, then turn it down to a steady simmer, uncovered.
-- Simmer for **~10 minutes**, stirring every couple of minutes, until most of the broth is absorbed and the orzo is just tender with a little bite.
-- Meanwhile, start checking the chicken at **16 minutes**. It's done when the crust is deep golden and the tomatoes have burst and slumped. Pull both pans when it's ready, even if the orzo isn't. The chicken happily rests while the orzo finishes.
-- 🌡️ **Pull the chicken at 160°F** in the thickest cutlet. It coasts up to 165°F while it rests.
-- ⚠️ **Stop the orzo while it's still a little soupy.** It keeps absorbing liquid off the heat, and the tomato juices are coming. If it goes dry before it's tender, add a splash more broth.
+### 5️⃣ Rotate the pans, toast the orzo · ⏱ at 8 min, then 4 min
+- When the timer goes, shake the veggies, swap the pans left/right, and turn each one 180°. This evens out hot spots.
+- **Set a timer for 8 more minutes** (the first chicken check).
+- Dutch oven on **5** with **1 tbsp olive oil** and the **1½ cups orzo**.
+- Stir constantly for **3–4 minutes** until most grains are golden and it smells like toast. Toasting adds nutty flavor and helps the grains hold their shape.
+- ⚠️ **Keep it moving.** Small pasta goes from golden to burnt in under a minute. Drop a notch if it's browning unevenly.
 
-### 6️⃣ Finish the Sunday Orzo · ⏱ 4 min
-- Turn off the burner. Scrape the **whole veggie pan** into the orzo pot, including every bit of the garlicky oil and tomato juice. That's the sauce.
-- Smash about **half the tomatoes** and all the **roasted garlic cloves** against the side of the pot with a spoon. The garlic is soft enough to melt right into the sauce.
-- **Cheese round 1:** add the **2 tbsp cold butter** and **¼ cup Parmesan (~20 g)** and stir hard for about 30 seconds, until the butter melts in and the orzo looks glossy.
-- Tear in the **basil**. Stir in more **broth**, a splash at a time, until it's creamy and loose.
-- **Cheese round 2:** stir in the other **¼ cup Parmesan (~20 g)**, then one last splash of broth if it tightens up.
-- ⚠️ **Two rounds, not one dump.** A big pile of cheese all at once seizes into stringy clumps. A smaller handful melts straight into the sauce, and the second round lands after the broth for a sharper, cheesier finish.
-- Because nothing gets drained, the starch from the orzo stays in the pot. That's what pulls the butter, oil, tomato juice and parm together into a creamy, almost risotto-like sauce. Cold butter melts slowly, so it blends into the sauce instead of leaving a greasy film on top.
+### 6️⃣ Simmer the orzo, pull the chicken · ⏱ ~12 min
+- Pour in **3 cups broth** and **½ tsp salt** (it'll sputter). Bring it to a boil, then turn it down to a steady simmer, uncovered.
+- Simmer **~10 minutes**, stirring every couple of minutes, until it's just tender with a little bite.
+- **When the timer goes (16 min total), check the chicken.** It's ready when the crust is deep golden and the tomatoes have burst.
+- 🌡️ **Pull the chicken at 160°F** in the thickest cutlet. It coasts to 165°F as it rests.
+- Pull **both pans** as soon as the chicken's done, even if the orzo isn't. The chicken is happy to rest.
+- ⚠️ **Turn off the orzo while it's still a little soupy.** It keeps drinking liquid, and the tomato juices are coming. Add a splash of broth if it goes dry before it's tender.
 
-### 7️⃣ Serve
-- Plate a cutlet next to a big scoop of the Sunday Orzo.
-- Cut the **lemon** into wedges and squeeze one over each cutlet right before you eat.
+### 7️⃣ Finish the Sunday Orzo · ⏱ 4 min
+- Burner off. Scrape the **whole veggie pan** into the pot, oil and juices included. That's the sauce.
+- Smash **half the tomatoes** and **all the garlic** against the side of the pot.
+- **Cheese round 1:** **2 tbsp cold butter** + **¼ cup Parmesan (~20 g)**. Stir hard ~30 seconds until glossy.
+- Tear in the **basil**. Splash in **broth** until creamy and loose.
+- **Cheese round 2:** the other **¼ cup Parmesan (~20 g)**, plus a last splash of broth if it tightens.
+- ⚠️ **Two rounds, not one dump.** A big pile of cheese seizes into stringy clumps.
+
+### 8️⃣ Serve
+- A cutlet next to a big scoop of orzo, with a **lemon wedge** squeezed over the chicken right before eating.
 
 ---
 
@@ -149,6 +156,8 @@ Sort everything into bowls by which pan it goes on, so loading the hot pans is f
 - **What ruins this: a soggy, pale crust.** The usual causes are dry crumbs with no oil, too much sour cream, or a pan that went in cold. If the chicken is at 160°F but the crust still looks pale, **broil for 1–2 minutes** and watch it the whole time, because panko goes from golden to burnt fast.
 - **Crust still pale even with less glue?** Pre-toast the crumbs. Stir the panko and oil in the Dutch oven on **5** for 3–4 minutes until golden, then mix in the parm and seasonings off the heat. Thin cutlets cook faster than panko browns, so crumbs that go in already golden only have to stay crisp.
 - **What else ruins it: dry chicken.** Usually that's uneven cutlets. Slice evenly, press the thick end down, and use a thermometer.
+- **Why the orzo goes creamy:** nothing gets drained, so the pasta starch stays in the pot and binds the butter, oil, tomato juice and parm into an almost risotto-like sauce. Cold butter melts slowly, so it blends in instead of leaving a greasy film.
+- **Why sour cream as the glue:** it holds the crust, keeps the breast juicy, and its tang goes with the lemon and parm.
 - **And: gluey orzo.** That comes from cooking it until it's dry in the pot. Pull it while it's still loose and let the veggie juices and residual heat finish it.
 - **Get an oven thermometer.** They're ~$8, and since your oven runs cold, it tells you how far off it really is. If it's way off, set the dial higher to make up the difference.
 - **Prep ahead:** cut the veggies and mix the crumbs in the morning, and keep them in the fridge. Crust the chicken right before it goes in, though. The crumbs go soft if they sit on the sour cream for hours.
