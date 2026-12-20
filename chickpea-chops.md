@@ -129,6 +129,12 @@
 - **Bee balm strength varies a lot** by plant, season, and drying. Taste a pinch first. If it numbs your tongue a little, use a level teaspoon. Pick any stem bits out of crumbled flower heads, and if the plant still has fresh flowers, scatter a few petals over the plate.
 - **Want a little smoke?** Swap **½ tsp** of the sweet paprika for smoked.
 - **No thyme sprigs?** A couple of fresh bee balm leaves work in the baste. Use fewer than you would thyme.
+- **Meatless night: crispy chickpeas over buttery limas.** Skip the pork and make the chickpeas the main event, piled over lemon-thyme lima beans. Serves 2. Buy **~2 cups (10–12 oz) frozen limas** (about ¾ of a 16 oz bag) and you only need **4 tbsp butter**.
+  - **Fry the chickpeas longer:** on **6** with **1 tbsp oil + 1 tbsp butter** and the rosemary sprig, about **8–10 minutes**, adding **2 tbsp butter** halfway. Done when they're deep golden and rattle when stirred.
+  - **Dust them off the heat:** lift the pot off the burner and toss in a mix of **½ tsp sweet paprika, ½ tsp crumbled bee balm, ¼ tsp garlic powder,** and a pinch of pepper. ⚠️ Never on the burner: paprika straight on hot metal turns bitter in under a minute. Scoop the chickpeas out and **leave the red butter in the pot.**
+  - **Steam the limas in that butter:** pot on **4**, add the frozen limas, **2 smashed garlic cloves, ~4 thyme sprigs, 1 tbsp butter,** and **¼ cup water**. Cover for **5–6 minutes** (Fordhooks may need 2 more), until creamy with no chalky center. Uncover to cook off the water, then salt and lemon to taste.
+  - **Chickpeas go on at the table,** since they soften on steamy limas within minutes. Mash a quarter of the limas against the pot for a creamier sauce, or top with a fried egg.
+  - **Why "lima"?** Named for Lima, Peru, the port Spanish ships carried them out of. In the American South they're "butter beans," which suits them here.
 - **Chickpeas not crisping?** They're still wet or crowded. Dry them better and give them the full 6 minutes before the beans go in.
 - **Asparagus in spring:** same blistering method, about 5 minutes. Thin spears are best.
 - **Why bee balm and thyme go together:** bee balm's oregano-like bite comes from **thymol and carvacrol**, the same compounds behind thyme and oregano. Wild bergamot (*Monarda fistulosa*) is the most oregano-like bee balm, and in parts of the Southwest it's called *oregano de la sierra*.

@@ -93,6 +93,14 @@
 - **Unsalted butter is tested and confirmed.** Since the finish is "add parm to taste," salted butter would over-season it before you get there.
 - **Using bacon?** Pour off some of the fat before the butter goes in, since bacon renders a lot more than pancetta.
 - **Want some acid to cut the richness?** Once the parm is in and the pan is off the heat, zest in about ½ lemon and squeeze in 1–2 tsp juice, then toss. The zest brings the bright lemon smell without much sourness, and the juice gives the cut. Keep it last and small, since juice in simmering cream can split it, and too much turns the dish sour. Easiest test: squeeze a wedge over just your own bowl first.
+- **Pangrattato version (vegetarian, no pancetta):** swap the pancetta for crunchy garlic-lemon breadcrumbs and a brown-butter base.
+  - **Make the pangrattato first:** toast **¼ cup panko** in **1 tbsp olive oil** over medium, stirring constantly, until deep golden and nutty (3–4 min). Off the heat, stir in **½ tsp garlic paste** (or 1 grated clove) so the pan's leftover heat cooks it without scorching, then tip it into a bowl right away and stir in the **zest of ½ lemon** and a pinch of salt. Wipe out the pan.
+  - **Brown the butter in place of step 2:** melt **2 tbsp unsalted butter** in the skillet over medium and swirl until the foam settles and the solids smell like toasted hazelnuts (2–3 min). That nutty depth stands in for the pancetta. Black specks and an acrid smell mean it burned, so start over.
+  - **Then step 3 as written,** minus the extra butter: heat down to medium-low first, cream in, plus **½ tsp garlic paste** stirred into the cream (it'd burn in the brown butter).
+  - **Season harder at the end.** Without pancetta it needs another handful of parm, then maybe a pinch of salt.
+  - **Crumbs go on at the table,** a big spoonful per bowl. Sitting in the sauce makes them soggy, and the crunch is the point.
+  - **Strictly vegetarian?** Real Parmigiano-Reggiano uses calf rennet. Grab a parmesan-style wedge labeled "microbial" or "vegetable rennet," and check the tortellini label too.
+  - *Pangrattato* just means "grated bread." In southern Italy it's "poor man's Parmesan": families who couldn't afford cheese toasted stale crumbs in olive oil and showered them over pasta.
 - **More green:** wilt a handful of baby spinach in with the peas.
 - **A pinch of nutmeg** in the cream is a classic Emilia-Romagna touch. Cream and nutmeg are the base of their besciamella.
 - **The history:** tortellini come from Emilia-Romagna, and Bologna and Modena still argue over who invented them. Legend says an innkeeper in Castelfranco Emilia shaped them after peeking at Venus's navel through a keyhole. Traditionally they're served *in brodo* (in broth). *Tortellini panna, prosciutto e piselli* was the rich, cream-sauced version that swept Italian trattorias in the 1980s, and this is basically that with pancetta swapped in.
