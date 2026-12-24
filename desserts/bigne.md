@@ -94,13 +94,13 @@
 - ⚠️ **Keep the door closed for the first 30 minutes.** The puffs are being held up by steam until their shells set, and a rush of cool air can collapse them. Use the oven light instead.
 - They're ready when they're a **deep golden brown all over**, including inside the cracks and around the bottom edge.
 - ⚠️ **Pale means underbaked.** Pull one puff out and leave it on the counter for 2 minutes. If it stays firm and feels light and hollow, they're done. If it softens or dents, bake the rest for 5 more minutes.
-- Pull pan 1, poke a small slit in the side of each puff (see step 7), and move them to a wire rack.
+- Pull pan 1, poke a small slit in the side of each puff (see step 7), and move them to a wire rack. They're done there, and they skip the oven-dry below. If they feel soft later, the re-crisp in step 7 fixes it.
 - Turn the oven **back up to 400°F** and give it about **10 minutes** to fully reheat. Pan 2 needs that same first blast of heat.
 - Bake **pan 2** exactly the same way: 20 minutes at 400°F, then 12–18 minutes at 350°F, door shut.
 
 ### 7️⃣ Let the steam out · ⏱ 10 min, plus 20 min to cool
 - Poke a small slit in the side of each pan 2 puff with a paring knife, so the steam inside can escape instead of turning the shell soggy.
-- Turn the oven off, put **both pans** in, and prop the door open with a wooden spoon for **10 minutes**. This dries the shells so they stay crisp.
+- Turn the oven off, leave pan 2 in, and prop the door open with a wooden spoon for **10 minutes**. This dries the shells so they stay crisp.
 - Move them to a **wire rack** and cool for about **20 minutes**, until completely cool. Air underneath keeps the bottoms from steaming and going soft, which happens if they sit on the pan. Warm puffs will melt the cream.
 - Store them empty in an airtight container **on the counter, not the fridge**, until it's time to fill. If they feel soft when you're ready, re-crisp at **300°F for 5 minutes** and cool.
 
