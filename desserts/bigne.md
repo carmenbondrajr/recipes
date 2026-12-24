@@ -13,12 +13,12 @@
 **Dairy**
 - Unsalted butter (8 tbsp / 1 stick / 113 g)
 - Large eggs (6). The recipe uses 4, and the other 2 are backup in case the dough needs loosening
-- **Heavy whipping cream (2 cups / one pint, or two 8 oz cartons).** Half-and-half and light cream won't whip, so check the label
+- **Heavy whipping cream (3 cups / 24 oz: one pint plus one 8 oz carton, or most of a quart).** Sized so every puff gets a hefty filling with cream left over. Half-and-half and light cream won't whip, so check the label
 
 **Pantry / Center Aisles**
 - All-purpose flour (1 cup / 130 g)
-- Powdered sugar (4 tbsp for the cream, plus more for dusting)
-- Vanilla extract (2 tsp)
+- Powdered sugar (6 tbsp for the cream, plus more for dusting)
+- Vanilla extract (1 tbsp)
 - Parchment paper
 
 **Gear worth checking**
@@ -44,9 +44,9 @@
 - 4 large eggs, plus 2 backup
 
 *The filling*
-- 2 cups cold heavy whipping cream
-- 4 tbsp powdered sugar, plus more for dusting
-- 2 tsp vanilla extract (1 tsp if making lemon cream)
+- 3 cups cold heavy whipping cream, which whips to about 6 cups
+- 6 tbsp powdered sugar, plus more for dusting
+- 1 tbsp vanilla extract (1½ tsp if making lemon cream)
 - *Optional:* 1 lemon, for zest
 
 ---
@@ -104,22 +104,22 @@
 - Move them to a **wire rack** and cool for about **20 minutes**, until completely cool. Air underneath keeps the bottoms from steaming and going soft, which happens if they sit on the pan. Warm puffs will melt the cream.
 - Store them empty in an airtight container **on the counter, not the fridge**, until it's time to fill. If they feel soft when you're ready, re-crisp at **300°F for 5 minutes** and cool.
 
-### 8️⃣ Whip the cream · ⏱ 3–4 min
+### 8️⃣ Whip the cream · ⏱ 4–5 min
 - Snap both chilled **beaters** into the mixer with it unplugged. If one won't click in, swap sides, because many mixers have one beater with a little collar that only fits one hole.
-- *Optional lemon cream:* zest about **2 tsp** from the lemon, yellow part only because the white pith is bitter. Put it in a small bowl with the **4 tbsp powdered sugar** and rub them together between your fingertips for about 30 seconds, like crumbling salt, until the sugar looks faintly yellow and damp and smells very lemony. The sugar crystals scrape the oil out of the zest, which carries the flavor through all the cream. Use this sugar below, and cut the vanilla to **1 tsp** so it backs up the lemon instead of covering it. Skip the juice, because it adds liquid and tartness without much more flavor.
-- In your chilled bowl, combine:
-  - **2 cups cold heavy whipping cream**
-  - **4 tbsp powdered sugar** (lemon sugar, if using)
-  - **2 tsp vanilla extract** (1 tsp for lemon cream)
+- *Optional lemon cream:* zest about **1 tbsp** from the lemon, yellow part only because the white pith is bitter. Put it in a small bowl with the **6 tbsp powdered sugar** and rub them together between your fingertips for about 30 seconds, like crumbling salt, until the sugar looks faintly yellow and damp and smells very lemony. The sugar crystals scrape the oil out of the zest, which carries the flavor through all the cream. Use this sugar below, and cut the vanilla to **1½ tsp** so it backs up the lemon instead of covering it. Skip the juice, because it adds liquid and tartness without much more flavor.
+- In your chilled bowl, which needs to be big (at least 4 qt) because the cream doubles, combine:
+  - **3 cups cold heavy whipping cream**
+  - **6 tbsp powdered sugar** (lemon sugar, if using)
+  - **1 tbsp vanilla extract** (1½ tsp for lemon cream)
 - Lower the beaters into the cream *before* turning the mixer on, then start on **low**. Starting high flings cream all over the kitchen.
 - Once it's frothy, after about 30 seconds, move up to **medium-high**. Move the beaters around the bowl, and tilt the bowl slightly so they stay buried in the cream.
-- It'll look like nothing is happening for about 2 minutes with a double batch, then it thickens fast. When you see soft trails behind the beaters, drop back to **low**.
+- It'll look like nothing is happening for about 2–3 minutes with this much cream, then it thickens fast. When you see soft trails behind the beaters, drop back to **low**.
 - Stop when you turn the mixer off, lift the beaters, and the cream on them holds a peak that just curls over at the tip. Always switch off before lifting the beaters out, or you'll splatter.
 - ⚠️ **Stop as soon as you hit that peak.** A mixer goes from perfect to grainy in seconds, much faster than whisking by hand. If it just starts looking rough, gently stir in **2–3 tbsp more cold cream** by hand to smooth it out.
 
 ### 9️⃣ Fill and serve · ⏱ 15 min
 - Slice off the top third of each puff with a serrated knife. Cutting them open is easier than injecting them, and it shows off the cream.
-- Spoon or pipe about **2 tbsp cream** into each one and set the top back on at a jaunty angle.
+- Pipe a generous **3 tbsp cream** into each one, mounded up above the rim. There's enough for all 32, so don't skimp and set the top back on at a jaunty angle.
 - Dust with **powdered sugar** through a small strainer. *Optional:* if you made lemon cream, zest a little more lemon over the tops.
 - Eat them within a couple of hours, while the shells still have some crispness.
 
