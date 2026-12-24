@@ -84,7 +84,9 @@
 
 ### 5️⃣ Pipe the puffs · ⏱ 8 min
 - Scrape the dough into a zip-top bag or pastry bag, push it toward one corner, and snip off about **¾ inch** of the corner.
-- Pipe **16 mounds per pan** across both pans, each about **1¼ inches wide** and about 1 inch tall, spacing them **2 inches apart** because they'll roughly double. Hold the bag still and straight up, squeeze, stop squeezing, then flick away.
+- Pipe **16 mounds per pan** across both pans, each about **1½ inches wide** and **1¼ inches tall**, spacing them **2 inches apart** because they'll roughly double. Go bigger than feels right: the big puffs are the best ones, and timid piping makes too many small ones (~37 instead of 32 the first time).
+- To build a tall mound, hold the bag straight up with the tip about ½ inch above the pan. Squeeze without moving so the dough piles up around the tip, raising the bag slowly as it grows. Then stop squeezing and flick away.
+- Keep them all about the same size so they finish baking at the same time.
 - Dip a fingertip in water and gently press down any pointy tips. Peaks burn before the rest of the puff is done, and smoother tops rise more evenly.
 - Pan 2 just waits on the counter while pan 1 bakes. Piped choux holds fine for under an hour.
 - If you're using the same pastry bag for the cream, wash and dry it while pan 1 bakes.
