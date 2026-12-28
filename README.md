@@ -42,7 +42,7 @@ grocery department, then the method, then tips.
 - [🧀 Party Mac](party-mac.md) — *Party Baked Mac & Cheese* · serves 6, 9×13, cheddar + fontina, panko top, holds warm for a party
 - [🐷 Pulled Porchetta](pulled-porchetta.md) — *Instant Pot Fennel-Rosemary Pulled Pork Sandwiches* · untried; the last loin version came out like a rubber tire
 - [🔥 Sausage and Pepper Soup](sausage-and-pepper-soup.md) — *Charred Pepper & Hot Sausage Soup* · stovetop Dutch oven, layered-flavor stuffed pepper soup
-- [🥟 Snow Day Dumplings](snow-day-dumplings.md) — *Creamy Chicken & Dumplings with Parm-Scallion Drop Dumplings* · one Dutch oven, poached-whole breast, roux + cream stew, no-peek steamed biscuit dumplings, makes ~6 bowls
+- [🥟 Snow Day Dumplings](snow-day-dumplings.md) — *Creamy Chicken & Dumplings with Parm-Scallion Drop Dumplings* · one Dutch oven, poached-whole breast, roux + cream stew, ~30 mini dumplings from a #100 scoop, makes ~6 bowls · 🔧 first run turned to paste, fixed
 - [🍅 Spezzatino](spezzatino.md) — *Beef Spezzatino* · Italian tomato-braised beef, peppers + chickpeas, garlic bread dunker
 
 ## Desserts
