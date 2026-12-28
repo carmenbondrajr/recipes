@@ -1,7 +1,7 @@
 # 🥟 Snow Day Dumplings
-### Creamy Chicken & Dumplings with Parm-Chive Drop Dumplings
+### Creamy Chicken & Dumplings with Parm-Scallion Drop Dumplings
 
-*One Dutch oven, ~1¼ hours, makes about 6 bowls (~4 qt). A thick, creamy, gravy-like chicken stew, the cozy Southern kind (and a grown-up take on the Campbell's can), with fluffy Parmesan-chive biscuit dumplings steamed right on top. Heat is given as numbers on the stove dial: **5** is medium.*
+*One Dutch oven, ~1¼ hours, makes about 6 bowls (~4 qt). A thick, creamy, gravy-like chicken stew, the cozy Southern kind (and a grown-up take on the Campbell's can), with fluffy Parmesan-scallion biscuit dumplings steamed right on top. Heat is given as numbers on the stove dial: **5** is medium.*
 
 ## Shopping List
 
@@ -11,7 +11,8 @@
 - 3 celery ribs
 - Garlic (3 cloves)
 - Fresh thyme (1 small pack, ~6 sprigs). **Pivot:** ¾ tsp dried thyme
-- **Chives (1 bunch).** About 3 tbsp chopped for the dumplings, plus more for the top
+- **Scallions / green onions (1 bunch).** Only the green tops get used: about 3 tbsp thinly sliced for the dumplings, plus more for the top
+  - Chives are the classic pick if you ever spot them. They swap 1:1 and are a little more delicate
 - Lemon (1)
 
 **Meat**
@@ -58,13 +59,13 @@
 - 1 cup frozen peas (optional)
 - ½ lemon
 
-*The Parm-chive dumplings (makes 14–16)*
+*The Parm-scallion dumplings (makes 14–16)*
 - 2 cups (240 g) all-purpose flour
 - 1 tbsp (12 g) baking powder
 - 1 tsp (3 g) Diamond Crystal kosher salt
 - ½ tsp black pepper
 - ½ cup (50 g) finely grated Parmesan
-- 3 tbsp chopped chives
+- 3 tbsp thinly sliced scallion greens
 - 4 tbsp (56 g) butter, melted
 - 1 cup (240 g) whole milk
 
@@ -81,7 +82,7 @@
   - **1 tsp (3 g) kosher salt**
   - **½ tsp black pepper**
   - **½ cup (50 g) Parmesan**
-  - **3 tbsp chopped chives**
+  - **3 tbsp thinly sliced scallion greens**
 
 ### 2️⃣ Sear the chicken · ⏱ 5 min
 - Turn the dial up to **6**, add **1 tbsp oil**, and wait for it to shimmer.
@@ -130,7 +131,7 @@
 - At 15 minutes, lift the lid. The dumplings should be **puffed, with dry, matte tops** that aren't shiny or wet. Poke a toothpick into the center of a big one. It should come out clean.
 - Not sure? Break one open. It should be fluffy all the way through, with no wet, dense dough line in the middle. If it's still gummy, put the lid back on for **3–5 more minutes**.
 - Pull the pot off the heat and let it rest **5 minutes, lid off**. The stew thickens up into that creamy, spoon-coating gravy as it cools a little.
-- Squeeze the **½ lemon** over the top. You won't taste lemon, but it keeps all that cream from tasting flat. Finish with chopped chives and plenty of black pepper, and put Parmesan on the table.
+- Squeeze the **½ lemon** over the top. You won't taste lemon, but it keeps all that cream from tasting flat. Finish with sliced scallion greens and plenty of black pepper, and put Parmesan on the table.
 
 ---
 
@@ -139,7 +140,7 @@
 - **What else ruins it: stringy chicken.** That's why the breast is poached whole and pulled at 155°F. Cubed breast simmered the whole time turns to dry little erasers.
 - **Thighs instead:** use **2 lb boneless thighs** and poach them to **175°F** (about **20–25 minutes**). Thighs get *more* tender the longer they go, and they bring more fat, so the stew comes out richer and closer to the canned flavor you like.
 - **Rotisserie shortcut:** skip the sear and the poach. Use **4 tbsp butter + 1 tbsp oil** to sweat the veg, let the broth simmer **10 minutes** on its own, then stir in **~4 cups shredded rotisserie chicken** with the cream. It's done in under an hour.
-- **Bisquick shortcut:** swap the dumpling dry mix for **2¼ cups Bisquick + the Parm + chives**, and use just **⅔ cup milk** (no melted butter). That's the back-of-the-box ratio, and it works great.
+- **Bisquick shortcut:** swap the dumpling dry mix for **2¼ cups Bisquick + the Parm + scallions**, and use just **⅔ cup milk** (no melted butter). That's the back-of-the-box ratio, and it works great.
 - **Rolled "slick" dumplings, the other camp:** a lot of Southern cooks roll a stiff biscuit dough thin, cut it into strips, and simmer them uncovered until they're silky and noodle-like. Same stew, totally different dumpling. Worth trying someday.
 - **Leftovers set up *thick*.** The dumplings keep drinking the gravy in the fridge. Reheat gently with a splash of that leftover half carton of broth, and re-check the salt.
 - **More Campbell's-y?** Use thighs, go up to the full **1 cup cream**, and be generous with black pepper. The can's flavor is mostly chicken fat, cream and pepper.
