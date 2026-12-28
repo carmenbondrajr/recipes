@@ -55,6 +55,7 @@
 - ½ cup (60 g) all-purpose flour
 - 6 cups low-sodium chicken broth
 - 2 bay leaves
+- 1 Parmesan rind, if you have one
 - ¾ cup (170 g) heavy cream
 - 1 cup frozen peas (optional)
 - ½ lemon
@@ -103,7 +104,7 @@
 
 ### 5️⃣ Add the broth and poach the chicken · ⏱ 20 min
 - Pour in the first **2 cups broth** and stir hard, scraping the bottom. ⚠️ **It'll seize into a thick, gluey paste for a moment.** That's normal. Keep stirring and it smooths out. Adding a little liquid first is what keeps the roux from going lumpy.
-- Pour in the remaining **4 cups broth** (6 cups total) and add the **2 bay leaves**.
+- Pour in the remaining **4 cups broth** (6 cups total) and add the **2 bay leaves** and the **Parm rind**, if you have one. The rind slowly melts savory, nutty depth into the broth without making it taste cheesy. It likes to stick to the bottom, so give it a nudge when you stir.
 - Turn up to **6** and bring it to a simmer, stirring now and then so nothing sticks.
 - Nestle the **chicken** in, browned side up, with any juices from the plate. Drop to **4**, set the lid on slightly ajar, and hold a **gentle simmer**: small bubbles in a few spots, with most of the surface quiet.
 - 🌡️ **Pull the chicken at 155°F** in the thickest part, usually **12–18 minutes** depending on thickness. It finishes cooking in the pot under the dumplings, so pulling it a bit early keeps it from going dry and stringy.
@@ -112,11 +113,11 @@
 - **While it poaches:** microwave the **4 tbsp (56 g) butter** in your big measuring cup until melted, about 45 seconds. Then pour cold milk on top until it reaches the **1¼ cup line** (that's the **1 cup / 240 g milk**). The butter may firm up into little flecks when the cold milk hits it. That's fine, and a bit like the cold butter in a biscuit.
 
 ### 6️⃣ Shred and finish the stew · ⏱ 5 min
-- Move the chicken to a cutting board and shred it into bite-size pieces with two forks. Fish out the **bay leaves**.
+- Move the chicken to a cutting board and shred it into bite-size pieces with two forks. Fish out the **bay leaves** and the **Parm rind** (squeeze it against the side of the pot first, since it's soaked up broth).
 - Stir the chicken back in along with:
   - **¾ cup (170 g) heavy cream** (about three-quarters of the carton)
   - **1 cup frozen peas**, if using
-- **Taste it now and salt it properly.** This is the last chance to stir before the lid goes on. Low-sodium broth usually needs **1–1½ tsp** more salt. It should taste well seasoned, not just "fine," because the dumplings will soak some of it up.
+- **Taste it now and salt it properly.** The rind adds some salt, so taste before you add any. This is the last chance to stir before the lid goes on. Low-sodium broth usually needs **1–1½ tsp** more salt. It should taste well seasoned, not just "fine," because the dumplings will soak some of it up.
 - Turn up to **5** and bring it back to a **steady simmer**, with bubbles across most of the surface. ⚠️ **Never drop dumplings into lukewarm stew.** Without bubbling liquid underneath, the bottoms sit in it and turn soggy and raw instead of steaming.
 
 ### 7️⃣ Mix and drop the dumplings · ⏱ 15 min, lid on
